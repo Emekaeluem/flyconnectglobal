@@ -1,0 +1,840 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn how FlyConnect Global collects, uses, shares and protects your personal information.">
+  <title>Privacy Policy | FlyConnect Global</title>
+
+  <style>
+    :root {
+      --navy: #102c60;
+      --blue: #1764bb;
+      --sky: #eaf4ff;
+      --ink: #14243a;
+      --muted: #617084;
+      --line: #e3eaf2;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 24px;
+    }
+
+    body {
+      margin: 0;
+      background: #f8fbff;
+      color: var(--ink);
+      font: 16px/1.75 system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: var(--blue);
+    }
+
+    a:focus-visible {
+      outline: 3px solid #6db6ff;
+      outline-offset: 3px;
+    }
+
+    /* HEADER */
+    .topbar {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: auto;
+      padding: 19px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: .015em;
+    }
+
+    .back {
+      font-size: .91rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(
+        120deg,
+        #102c60,
+        #1556a1 78%,
+        #2878c9
+      );
+      color: #fff;
+      padding: 80px 24px 88px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 370px;
+      height: 370px;
+      border: 1px solid #ffffff29;
+      border-radius: 50%;
+      right: -90px;
+      bottom: -230px;
+      box-shadow:
+        0 0 0 80px #ffffff08,
+        0 0 0 160px #ffffff06;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1180px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      font-size: .75rem;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: .19em;
+      color: #b8dcff;
+      margin: 0 0 12px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.35rem, 5.8vw, 4.3rem);
+      line-height: 1.12;
+      letter-spacing: -.045em;
+    }
+
+    .intro {
+      max-width: 700px;
+      color: #e0eeff;
+      font-size: 1.06rem;
+      margin: 0 0 21px;
+    }
+
+    .updated {
+      display: inline-block;
+      border: 1px solid #ffffff53;
+      border-radius: 999px;
+      padding: 5px 15px;
+      font-size: .85rem;
+      color: #eef6ff;
+    }
+
+    /* MAIN LAYOUT */
+    .page {
+      max-width: 1180px;
+      margin: -33px auto 80px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: 250px minmax(0, 1fr);
+      gap: 30px;
+      align-items: start;
+      position: relative;
+    }
+
+    .sidebar,
+    .content {
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: 0 16px 44px #102c6010;
+      border-radius: 17px;
+    }
+
+    /* SIDEBAR NAVIGATION */
+    .sidebar {
+      padding: 25px 19px;
+      position: sticky;
+      top: 20px;
+    }
+
+    .sidebar h2 {
+      margin: 0 0 14px;
+      padding: 0 10px;
+      font-size: .85rem;
+      text-transform: uppercase;
+      letter-spacing: .09em;
+      color: var(--muted);
+    }
+
+    .sidebar a {
+      display: block;
+      border-radius: 9px;
+      padding: 8px 10px;
+      text-decoration: none;
+      font-size: .88rem;
+      font-weight: 600;
+      color: #43556e;
+    }
+
+    .sidebar a:hover,
+    .sidebar a:focus-visible {
+      background: var(--sky);
+      color: var(--navy);
+    }
+
+    /* CONTENT */
+    .content {
+      padding: 40px clamp(22px, 4.5vw, 60px);
+    }
+
+    section {
+      padding: 25px 0;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 26px;
+    }
+
+    section:first-child {
+      padding-top: 0;
+    }
+
+    section:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: clamp(1.21rem, 2.5vw, 1.48rem);
+      line-height: 1.35;
+      margin: 0 0 13px;
+      letter-spacing: -.02em;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin: 0 0 14px;
+    }
+
+    li {
+      padding-left: 4px;
+      margin: 5px 0;
+    }
+
+    .notice {
+      background: #f0f7ff;
+      border-left: 4px solid var(--blue);
+      padding: 17px 19px;
+      border-radius: 0 10px 10px 0;
+    }
+
+    .contact {
+      background: var(--sky);
+      padding: 23px;
+      border-radius: 12px;
+    }
+
+    .contact strong {
+      color: var(--navy);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 26px 24px 36px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .89rem;
+    }
+
+    footer a {
+      margin: 0 8px;
+    }
+
+    /* TABLET RESPONSIVENESS */
+    @media (max-width: 850px) {
+      .page {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1px 8px;
+      }
+    }
+
+    /* MOBILE & IPHONE RESPONSIVENESS */
+    @media (max-width: 520px) {
+      body {
+        font-size: 15px;
+      }
+
+      .hero {
+        padding: 54px 20px 71px;
+      }
+
+      .page {
+        padding: 0 15px;
+        margin-bottom: 45px;
+      }
+
+      .topbar-inner {
+        padding: 15px 18px;
+      }
+
+      .brand {
+        font-size: 1rem;
+      }
+
+      .back {
+        font-size: .8rem;
+      }
+
+      .sidebar {
+        padding: 18px 13px;
+      }
+
+      .sidebar nav {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar a {
+        padding: 6px 10px;
+      }
+
+      .content {
+        padding: 26px 20px;
+      }
+
+      section {
+        padding: 22px 0;
+      }
+
+      .contact {
+        padding: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        FLYCONNECT GLOBAL
+      </a>
+
+      <a href="index.html" class="back">
+        &larr; Back to Home
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">
+        Trust. Transparency. Your Privacy.
+      </p>
+
+      <h1>Privacy Policy</h1>
+
+      <p class="intro">
+        Your journey matters. So does your privacy.
+        Learn how FlyConnect Global handles your
+        personal information when you explore,
+        enquire about, or book travel services with us.
+      </p>
+
+      <span class="updated">
+        Last updated: 14 November 2026
+      </span>
+    </div>
+  </div>
+
+  <!-- MAIN PAGE -->
+  <main class="page">
+
+    <!-- NAVIGATION -->
+    <aside class="sidebar"
+      aria-label="Privacy policy navigation">
+
+      <h2>On this page</h2>
+
+      <nav>
+        <a href="#overview">01. Overview</a>
+        <a href="#information">02. Information We Collect</a>
+        <a href="#sources">03. How We Collect It</a>
+        <a href="#purposes">04. How We Use It</a>
+        <a href="#lawful-bases">05. Lawful Bases</a>
+        <a href="#sharing">06. Sharing Information</a>
+        <a href="#international">07. International Transfers</a>
+        <a href="#security">08. Security</a>
+        <a href="#retention">09. Retention</a>
+        <a href="#cookies">10. Cookies</a>
+        <a href="#rights">11. Your Rights</a>
+        <a href="#children">12. Children's Data</a>
+        <a href="#external">13. External Websites</a>
+        <a href="#changes">14. Changes</a>
+        <a href="#contact">15. Contact Us</a>
+      </nav>
+
+    </aside>
+
+    <!-- PRIVACY POLICY CONTENT -->
+    <article class="content">
+
+      <section id="overview">
+        <h2>01. Overview</h2>
+
+        <p>
+          FlyConnect Global ("FlyConnect", "we",
+          "our", or "us") respects your privacy.
+          This Privacy Policy describes how we collect
+          and process personal information when you
+          visit our website, communicate with us,
+          request travel information, or use our
+          travel-related services.
+        </p>
+
+        <p>
+          This policy covers information handled by
+          FlyConnect Global. Airlines, hotels,
+          embassies, immigration authorities,
+          payment providers, and other third parties
+          may process your information under their
+          own privacy notices.
+        </p>
+
+        <p class="notice">
+          <strong>Important:</strong>
+          Please read this policy before submitting
+          personal details or travel documents
+          through our website or communication channels.
+        </p>
+      </section>
+
+      <section id="information">
+        <h2>02. Information We Collect</h2>
+
+        <p>
+          Depending on the services you request,
+          we may collect:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Contact details:</strong>
+            your name, email address, phone number,
+            and preferred contact method.
+          </li>
+
+          <li>
+            <strong>Travel details:</strong>
+            destinations, travel dates, itineraries,
+            booking preferences, passenger names,
+            and special assistance requests.
+          </li>
+
+          <li>
+            <strong>Identification and documentation:</strong>
+            date of birth, nationality, passport details,
+            and visa-support documents where necessary
+            for a requested service.
+          </li>
+
+          <li>
+            <strong>Transaction information:</strong>
+            booking references, payment status,
+            invoices, and transaction confirmations.
+            Payment card data may be handled directly
+            by a payment provider rather than by FlyConnect.
+          </li>
+
+          <li>
+            <strong>Communications:</strong>
+            enquiries, messages, feedback, and
+            correspondence with our team.
+          </li>
+
+          <li>
+            <strong>Website information:</strong>
+            IP address, device and browser details,
+            pages visited, and cookie-related
+            information, where these technologies
+            are enabled.
+          </li>
+        </ul>
+
+        <p>
+          We may also need limited sensitive information,
+          such as accessibility or health-related
+          assistance requirements, where necessary
+          for travel arrangements and permitted by law.
+          We will seek explicit consent when required.
+        </p>
+      </section>
+
+      <section id="sources">
+        <h2>03. How We Collect Information</h2>
+
+        <p>
+          We may receive your information when you
+          complete an enquiry or booking form,
+          contact us by email, phone or messaging
+          platform, purchase or request a travel service,
+          or browse our website.
+        </p>
+
+        <p>
+          We may also receive relevant information
+          from another traveller who makes a booking
+          on your behalf, or from travel partners
+          helping us fulfil a service.
+        </p>
+
+        <p>
+          If you provide information about another
+          person, please ensure you are authorised
+          to share it and that the person is informed
+          about this policy.
+        </p>
+      </section>
+
+      <section id="purposes">
+        <h2>04. How We Use Your Information</h2>
+
+        <p>
+          We process personal information to respond
+          to enquiries; prepare quotes and travel
+          itineraries; arrange flights, accommodation,
+          tours, and other requested services;
+          provide visa-related administrative support
+          where offered; confirm payments and bookings;
+          send essential service updates; provide
+          customer support; prevent fraud; meet
+          applicable legal requirements; and improve
+          our website and customer experience.
+        </p>
+
+        <p>
+          We send promotional offers and marketing
+          communications only where we have an
+          appropriate lawful basis. You may opt out
+          of direct marketing at any time.
+        </p>
+      </section>
+
+      <section id="lawful-bases">
+        <h2>05. Lawful Bases for Processing</h2>
+
+        <p>
+          As applicable, we rely on processing necessary
+          to take steps at your request before entering
+          a contract or to fulfil a contract;
+          compliance with legal obligations;
+          our legitimate interests in operating,
+          securing, and improving our services where
+          those interests do not override your rights;
+          or your consent, including where required
+          for certain marketing, cookies, or
+          sensitive information.
+        </p>
+
+        <p>
+          Where consent is the basis for processing,
+          you can withdraw it at any time.
+          Withdrawal does not invalidate processing
+          lawfully carried out before your withdrawal.
+        </p>
+      </section>
+
+      <section id="sharing">
+        <h2>06. When We Share Your Information</h2>
+
+        <p>
+          We may share necessary information with
+          service providers involved in your requested
+          arrangements, such as airlines,
+          accommodation providers, tour operators,
+          transfer services, booking systems,
+          insurance providers, and payment processors.
+        </p>
+
+        <p>
+          For visa-related services, information may
+          also be supplied to relevant embassies,
+          visa application centres, or authorities.
+        </p>
+
+        <p>
+          We may disclose information to technical
+          service providers supporting our website
+          and communications, or to regulators and
+          law enforcement where required by law.
+          We do not disclose personal information
+          to unrelated parties for their own marketing
+          without an appropriate lawful basis.
+        </p>
+      </section>
+
+      <section id="international">
+        <h2>07. International Data Transfers</h2>
+
+        <p>
+          International travel arrangements may
+          require personal information to be sent
+          to organisations or authorities outside Nigeria.
+        </p>
+
+        <p>
+          Where required, we will use a lawful
+          transfer mechanism and appropriate safeguards
+          under applicable data protection law.
+          Privacy protections in destination countries
+          may differ from those in Nigeria.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>08. How We Protect Your Information</h2>
+
+        <p>
+          We take reasonable technical and organisational
+          steps to protect personal information against
+          unauthorised access, alteration, disclosure,
+          loss, or misuse.
+        </p>
+
+        <p>
+          Such measures may include restricting access
+          to authorised personnel, maintaining secure
+          systems, and applying appropriate safeguards
+          to information shared with service providers.
+        </p>
+
+        <p>
+          No online service or transmission method
+          can be guaranteed completely secure.
+          Please avoid sending sensitive travel
+          documents through untrusted channels.
+        </p>
+      </section>
+
+      <section id="retention">
+        <h2>09. How Long We Keep Information</h2>
+
+        <p>
+          We retain personal information only for as
+          long as reasonably necessary to fulfil
+          the purposes described in this policy,
+          including completing travel services,
+          handling enquiries or disputes,
+          maintaining relevant records,
+          and meeting legal, tax, accounting,
+          or regulatory obligations.
+        </p>
+
+        <p>
+          Specific periods depend on the type of
+          information, the service involved,
+          legal requirements, and whether an ongoing
+          dispute or legitimate need requires
+          continued retention.
+        </p>
+
+        <p>
+          When information is no longer required,
+          we will delete, anonymise, or otherwise
+          securely dispose of it,
+          subject to applicable law.
+        </p>
+      </section>
+
+      <section id="cookies">
+        <h2>10. Cookies and Website Analytics</h2>
+
+        <p>
+          Our website may use cookies or similar
+          technologies to support essential functionality,
+          remember preferences, and understand
+          website performance.
+        </p>
+
+        <p>
+          Where consent is required for non-essential
+          cookies, we will request it before enabling them.
+        </p>
+
+        <p>
+          You can manage cookies through your browser
+          settings and, where provided, the website's
+          cookie preference controls.
+          Disabling some cookies may affect
+          certain features.
+        </p>
+      </section>
+
+      <section id="rights">
+        <h2>11. Your Privacy Rights</h2>
+
+        <p>
+          Subject to applicable law and exceptions,
+          you may have the right to request access
+          to personal information we hold about you;
+          ask us to correct inaccurate information;
+          request deletion or restriction;
+          object to certain uses; request portability;
+          withdraw consent where applicable;
+          and challenge qualifying automated decisions.
+        </p>
+
+        <p>
+          To exercise a right, contact us using
+          the details below. We may need to verify
+          your identity before responding.
+        </p>
+
+        <p>
+          You may also lodge a complaint with the
+          <a href="https://ndpc.gov.ng/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Nigeria Data Protection Commission (NDPC)
+          </a>.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>12. Children's Information</h2>
+
+        <p>
+          Information about children may be needed
+          where a parent or authorised guardian
+          requests travel services for a minor.
+        </p>
+
+        <p>
+          We handle such information only where
+          necessary and with an appropriate lawful
+          basis, including parental or guardian consent
+          where required by law.
+        </p>
+      </section>
+
+      <section id="external">
+        <h2>13. Links to Other Websites</h2>
+
+        <p>
+          Our website may contain links to third-party
+          booking platforms, airlines, hotels,
+          payment services, or other travel resources.
+        </p>
+
+        <p>
+          We are not responsible for their separate
+          privacy practices. Please review their
+          policies before providing information.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>14. Changes to This Privacy Policy</h2>
+
+        <p>
+          We may update this policy when our services,
+          data practices, or applicable requirements change.
+        </p>
+
+        <p>
+          We will publish the revised policy on
+          this page and update the date shown above.
+          Where required, we will provide additional notice.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>15. Contact Us</h2>
+
+        <div class="contact">
+          <p>
+            <strong>FlyConnect Global</strong>
+          </p>
+
+          <p>
+            For questions about this policy,
+            your information, or a privacy rights
+            request, please contact our team
+            through the details on our
+            <a href="contact.html">Contact Us page</a>.
+          </p>
+
+          <p>
+            <strong>Business address:</strong>
+            [Insert verified business address]
+          </p>
+
+          <p>
+            <strong>Privacy email:</strong>
+            [Insert verified privacy/contact email]
+          </p>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      &copy; <span id="year">2026</span>
+      FlyConnect Global. All rights reserved.
+    </p>
+
+    <a href="index.html">Home</a>
+    <a href="privacy-policy.html" aria-current="page">
+      Privacy Policy
+    </a>
+    <a href="contact.html">Contact Us</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
