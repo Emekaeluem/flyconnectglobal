@@ -588,19 +588,5 @@
 
 <script src="script.js"></script>
 <script src="/flyconnect-ai.js" defer></script>
-<script>
-  (function () {
-    var preloader = document.getElementById('preloader');
-    function hide() {
-      if (!preloader || preloader.classList.contains('is-hidden')) return;
-      preloader.classList.add('is-hidden');
-      setTimeout(function () { preloader.remove(); }, 450);
-    }
-    if (document.readyState === 'complete') { hide(); }
-    else { window.addEventListener('load', hide); }
-    // Fallback: never leave visitors stuck on the spinner if a large asset stalls
-    setTimeout(hide, 8000);
-  })();
-</script>
 </body>
 </html>
