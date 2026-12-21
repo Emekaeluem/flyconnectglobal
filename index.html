@@ -3,28 +3,604 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex">
-<title>Loading…</title>
+<title>Fly Connect Global — Your Journey Beyond Borders Starts Here</title>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/flyconnect-ai.css">
 <style>
-  html, body { height: 100%; margin: 0; }
-  body {
+  #preloader {
+    position: fixed; inset: 0; z-index: 99999;
     display: flex; align-items: center; justify-content: center;
-    min-height: 100vh; background: #f7f5f1;
+    background: #f7f5f1;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
   }
-  .spinner {
+  #preloader.is-hidden { opacity: 0; visibility: hidden; }
+  #preloader .spinner {
     width: 48px; height: 48px;
     border: 4px solid rgba(29, 29, 31, 0.15);
     border-top-color: #1d1d1f;
     border-radius: 50%;
-    animation: spin 0.9s linear infinite;
+    animation: preloader-spin 0.9s linear infinite;
   }
-  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes preloader-spin { to { transform: rotate(360deg); } }
   @media (prefers-reduced-motion: reduce) {
-    .spinner { animation-duration: 3s; }
+    #preloader .spinner { animation-duration: 3s; }
   }
 </style>
 </head>
-<body>
-  <div class="spinner" role="status" aria-label="Loading"></div>
+<body class="home-page">
+<div id="preloader" role="status" aria-label="Loading">
+  <div class="spinner"></div>
+</div>
+
+
+<section class="hero">
+  <video
+    class="hero__video"
+    src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/flyvideo1.mp4"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="auto"
+  ></video>
+  <div class="hero__overlay"></div>
+
+  <button class="sound-toggle" id="soundToggle" aria-label="Unmute video" aria-pressed="false">
+    <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M22 9 16 15M16 9l6 6"/></svg>
+    <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a9 9 0 0 1 0 12"/></svg>
+  </button>
+
+  <div class="hero__content">
+    <nav class="nav">
+      <a href="/" class="nav__logo">
+        <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/lightlogo.png" alt="Fly Connect Global">
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav__menu" id="navMenu">
+        <a href="/" class="nav__link nav__link--plain">Home</a>
+        <a href="/services" class="nav__link nav__link--plain">Services</a>
+        <a href="/about" class="nav__link nav__link--plain">About</a>
+        <a href="/contact" class="nav__link nav__link--plain">Contact</a>
+        <a href="/partner" class="nav__link nav__link--plain">Partner</a>
+
+        <a href="/find-my-route" class="nav__cta nav__cta--mobile">Find My Route</a>
+      </div>
+
+      <a href="/find-my-route" class="nav__cta">Find My Route</a>
+    </nav>
+
+    <div class="hero__center">
+      <h1 class="hero__headline">Your Journey Beyond Borders Starts Here</h1>
+      <div class="hero__actions">
+        <a href="#find-route" class="btn-primary">
+          Start Your Journey
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#services" class="btn-secondary">Explore Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="services__intro reveal">
+    <div class="services__kicker"><span class="services__kicker-dash"></span>Our Services</div>
+    <h2 class="services__title">Six Ways We Get You Moving</h2>
+  </div>
+
+  <div class="services__hscroll-spacer" id="servicesHScrollSpacer">
+    <div class="services__hscroll" id="servicesHScroll">
+      <div class="services__hscroll-track" id="servicesHScrollTrack">
+        <article class="services__slide">
+          <div class="services__slide-media">
+            <video class="services__slide-video" src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/study_abroad.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          </div>
+          <div class="services__slide-content">
+            <span class="services__slide-num">01</span>
+            <h3 class="services__slide-title">Study Abroad</h3>
+            <p class="services__slide-text">Find the right program, destination, documents, and timing.</p>
+            <a href="/study" class="services__slide-cta">
+              Explore Options
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="services__slide">
+          <div class="services__slide-media">
+            <video class="services__slide-video" src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/work_visa.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          </div>
+          <div class="services__slide-content">
+            <span class="services__slide-num">02</span>
+            <h3 class="services__slide-title">Work &amp; Relocate</h3>
+            <p class="services__slide-text">Plan your profile, documents, work route, and long-term move with one guided process.</p>
+            <a href="/work-relocation" class="services__slide-cta">
+              Start Your Move
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="services__slide">
+          <div class="services__slide-media">
+            <video class="services__slide-video" src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/tourist.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          </div>
+          <div class="services__slide-content">
+            <span class="services__slide-num">03</span>
+            <h3 class="services__slide-title">Visit &amp; Tourism</h3>
+            <p class="services__slide-text">Curated trips, smoother planning, and experiences built around your pace.</p>
+            <a href="/visit-tourism" class="services__slide-cta">
+              Plan Your Trip
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="services__slide">
+          <div class="services__slide-media">
+            <video class="services__slide-video" src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/book_flight.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          </div>
+          <div class="services__slide-content">
+            <span class="services__slide-num">04</span>
+            <h3 class="services__slide-title">Book A Flight</h3>
+            <p class="services__slide-text">Compare options, confirm details, and get human help before you fly.</p>
+            <a href="/book-flight" class="services__slide-cta">
+              Book Now
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <div class="services__inline-grid">
+    <div class="services__inline-card reveal">
+      <span class="services__inline-num">05</span>
+      <h3 class="services__inline-title">Business &amp; Investment</h3>
+      <p class="services__inline-text">Prepare meetings, trade visits, market discovery, and opportunity travel with confidence.</p>
+      <a href="/business" class="services__inline-cta">
+        Explore Opportunities
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="services__inline-card reveal">
+      <span class="services__inline-num">06</span>
+      <h3 class="services__inline-title">Leadership &amp; Exchange</h3>
+      <p class="services__inline-text">Explore programs that build perspective, professional networks, and global exposure.</p>
+      <a href="/leadership-exchange" class="services__inline-cta">
+        View Programs
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="mission" id="mission">
+  <div class="mission__cards">
+    <div class="mission__card reveal">
+      <div class="mission__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8"></polygon>
+        </svg>
+      </div>
+      <h3 class="mission__card-title">Our Mission</h3>
+      <p class="mission__card-text">To connect people and opportunities through seamless travel, education, work and relocation, and business solutions.</p>
+    </div>
+
+    <div class="mission__card reveal">
+      <div class="mission__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z"></path>
+          <circle cx="12" cy="12" r="3"></circle>
+        </svg>
+      </div>
+      <h3 class="mission__card-title">Our Vision</h3>
+      <p class="mission__card-text">To be a trusted global mobility brand helping people and organizations move forward with confidence.</p>
+    </div>
+
+    <div class="mission__card reveal">
+      <div class="mission__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21s7.5-3.5 7.5-9V6l-7.5-3-7.5 3v6c0 5.5 7.5 9 7.5 9Z"></path>
+          <path d="M9 12.2l2.1 2.1L15.5 10"></path>
+        </svg>
+      </div>
+      <h3 class="mission__card-title">Our Promise</h3>
+      <p class="mission__card-text">We deliver clarity, reliability, and genuine support at every step of the journey.</p>
+    </div>
+  </div>
+
+  <div class="mission__video reveal">
+    <img
+      class="mission__image-el"
+      src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/vision.jpeg"
+      alt="Fly Connect Global mission and vision"
+      loading="lazy"
+    >
+  </div>
+</section>
+
+<section class="testimonials" id="testimonials">
+  <div class="testimonials__grid">
+    <figure class="testimonials__grid-item reveal">
+      <div class="testimonials__grid-item-inner">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/testimonial1.jpeg" alt="Fly Connect Global client celebrating their travel success" loading="lazy">
+    </div>
+  
+    </figure>
+    <figure class="testimonials__grid-item reveal">
+      <div class="testimonials__grid-item-inner">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/testimonial2.jpeg" alt="Fly Connect Global client celebrating their travel success" loading="lazy">
+    </div>
+  
+    </figure>
+    <figure class="testimonials__grid-item reveal">
+      <div class="testimonials__grid-item-inner">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/testimonial3.jpeg" alt="Fly Connect Global client celebrating their travel success" loading="lazy">
+    </div>
+  
+    </figure>
+    <figure class="testimonials__grid-item reveal">
+      <div class="testimonials__grid-item-inner">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/testimonial4.jpeg" alt="Fly Connect Global client celebrating their travel success" loading="lazy">
+    </div>
+  
+    </figure>
+    <figure class="testimonials__grid-item reveal">
+      <div class="testimonials__grid-item-inner">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/testimonial5.jpeg" alt="Fly Connect Global client celebrating their travel success" loading="lazy">
+    </div>
+  
+    </figure>
+    <figure class="testimonials__grid-item reveal">
+      <div class="testimonials__grid-item-inner">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/testimonial6.jpeg" alt="Fly Connect Global client celebrating their travel success" loading="lazy">
+    </div>
+  
+    </figure>
+  </div>
+
+  <div class="testimonials__content">
+    <div class="testimonials__kicker reveal"><span class="testimonials__kicker-dash"></span>Testimonials</div>
+    <h2 class="testimonials__title reveal">Real Stories.<br>Real Outcomes.</h2>
+    <p class="testimonials__subtitle reveal">Every approval has a story.</p>
+
+    <a href="#" class="testimonials__btn reveal">
+      See More
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <div class="testimonials__quotes">
+      <!-- Testimonial quotes go here once provided -->
+    </div>
+  </div>
+</section>
+
+<section class="stats" id="stats">
+  <div class="stats__intro reveal">
+    <div class="stats__kicker"><span class="stats__kicker-dash"></span>Trusted Results</div>
+    <h2 class="stats__title">Our Numbers</h2>
+    <p class="stats__subtitle">Real experiences, practical guidance, and outcomes that reflect our commitment to excellent travel and relocation support.</p>
+  </div>
+
+  <div class="stats__grid">
+    <div class="stats__item reveal">
+      <div class="stats__icon stats__icon--blue">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-4.42 0-8 2.69-8 6v2h16v-2c0-3.31-3.58-6-8-6Z"/></svg>
+      </div>
+      <div class="stats__number stats__number--blue" data-target="14" data-decimals="0" data-suffix="K+">0</div>
+      <div class="stats__label">Happy Travelers</div>
+    </div>
+    <div class="stats__item reveal">
+      <div class="stats__icon stats__icon--pink">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z"/></svg>
+      </div>
+      <div class="stats__number stats__number--pink" data-target="4.8" data-decimals="1" data-suffix="/5">0</div>
+      <div class="stats__label">Average Client Rating</div>
+    </div>
+    <div class="stats__item reveal">
+      <div class="stats__icon stats__icon--teal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg>
+      </div>
+      <div class="stats__number stats__number--teal" data-target="247" data-decimals="0" data-suffix="+">0</div>
+      <div class="stats__label">Destinations Covered</div>
+    </div>
+    <div class="stats__item reveal">
+      <div class="stats__icon stats__icon--orange">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3a1 1 0 0 0-1 1v17a1 1 0 1 0 2 0v-6h11.5a1 1 0 0 0 .8-1.6L15 11l3.3-4.4A1 1 0 0 0 17.5 5H6V4a1 1 0 0 0-1-1Z"/></svg>
+      </div>
+      <div class="stats__number stats__number--orange" data-target="55" data-decimals="0" data-suffix="+">0</div>
+      <div class="stats__label">Countries Reached</div>
+    </div>
+  </div>
+</section>
+
+<section class="find-route" id="find-route-section">
+  <div class="find-route__inner">
+    <div class="find-route__text reveal">
+      <h2 class="find-route__title">Find Your Perfect Route Here</h2>
+      <p class="find-route__subtitle">We&rsquo;ve spent over half-a-decade perfecting a faster, easier, quality-first international study application process, work permits and tourist visas. Now, the world is yours to explore in just a few clicks.</p>
+
+      <div class="find-route__point">
+        <div class="find-route__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a4 4 0 0 0-4-2H2v14h6a4 4 0 0 1 4 2 4 4 0 0 1 4-2h6V2h-6a4 4 0 0 0-4 2Z"/><path d="M12 4v16"/></svg>
+        </div>
+        <p class="find-route__point-text">Easily apply to multiple programs</p>
+      </div>
+
+      <div class="find-route__point">
+        <div class="find-route__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><circle cx="12" cy="10" r="2"/><path d="M9 16h6"/></svg>
+        </div>
+        <p class="find-route__point-text">Find your perfect program from 150,000+ options in five top destinations</p>
+      </div>
+
+      <div class="find-route__point">
+        <div class="find-route__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/></svg>
+        </div>
+        <p class="find-route__point-text">Get a higher chance of success with quality checks and AI technology</p>
+      </div>
+
+      <a href="/find-my-route" class="find-route__btn">Find My Route</a>
+    </div>
+
+    <div class="find-route__media reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/section.jpg" alt="Find your perfect international route with Fly Connect Global" class="find-route__photo" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="live-products" id="live-products">
+  <div class="live-products__ticker">
+    <div class="live-products__ticker-track">
+      <span>Study Abroad</span><span aria-hidden="true">•</span>
+      <span>Work Visas</span><span aria-hidden="true">•</span>
+      <span>Travel Packages</span><span aria-hidden="true">•</span>
+      <span>Business Migration</span><span aria-hidden="true">•</span>
+      <span>Partnership Programmes</span><span aria-hidden="true">•</span>
+      <span>Study Abroad</span><span aria-hidden="true">•</span>
+      <span>Work Visas</span><span aria-hidden="true">•</span>
+      <span>Travel Packages</span><span aria-hidden="true">•</span>
+      <span>Business Migration</span><span aria-hidden="true">•</span>
+      <span>Partnership Programmes</span><span aria-hidden="true">•</span>
+    </div>
+  </div>
+
+  <div class="live-products__inner">
+    <div class="live-products__intro reveal">
+      <div class="live-products__kicker"><span class="live-products__kicker-dash"></span>Available Now</div>
+      <h2 class="live-products__title">Our Current Packages.</h2>
+    </div>
+
+    <div class="live-products__layout">
+      <article class="live-products__spotlight reveal" id="lpSpotlight" aria-label="Featured package">
+        <div class="live-products__spotlight-poster">
+          <img class="live-products__spotlight-media" id="lpImage" src="images/Package1.jpeg" alt="Study in France without IELTS package poster">
+          <div class="live-products__spotlight-dots" id="lpDots" aria-label="Choose a featured package">
+            <button type="button" class="live-products__spotlight-dot is-active" aria-label="Show France package" aria-current="true"><i></i></button>
+            <button type="button" class="live-products__spotlight-dot" aria-label="Show UK package"><i></i></button>
+            <button type="button" class="live-products__spotlight-dot" aria-label="Show Finland package"><i></i></button>
+            <button type="button" class="live-products__spotlight-dot" aria-label="Show Qatar package"><i></i></button>
+            <button type="button" class="live-products__spotlight-dot" aria-label="Show Morocco package"><i></i></button>
+          </div>
+        </div>
+      </article>
+
+      <div class="live-products__scroll" aria-label="All five current packages">
+        <div class="live-products__track" id="lpTrack">
+          <article class="live-products__item">
+            <div class="live-products__item-media"><img src="images/Package1.jpeg" alt="France study package poster" loading="lazy"></div>
+            <div class="live-products__item-body">
+              <span class="live-products__item-label">Study Abroad · France</span>
+              <h4 class="live-products__item-name">Study In France Without IELTS</h4>
+              <p class="live-products__item-desc">Bachelor’s and master’s options in France without IELTS. See the age and academic criteria on the poster.</p>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="live-products__item">
+            <div class="live-products__item-media"><img src="images/Package2.jpeg" alt="UK MRes study package poster" loading="lazy"></div>
+            <div class="live-products__item-body">
+              <span class="live-products__item-label">Study Abroad · United Kingdom</span>
+              <h4 class="live-products__item-name">Study In The UK With Your Dependants</h4>
+              <p class="live-products__item-desc">Explore the January 2027 MRes intake and the dependant route shown on this package poster.</p>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="live-products__item">
+            <div class="live-products__item-media"><img src="images/Package3.jpeg" alt="Finland study package poster" loading="lazy"></div>
+            <div class="live-products__item-body">
+              <span class="live-products__item-label">Study Abroad · Finland</span>
+              <h4 class="live-products__item-name">Study, Work &amp; Build Your Future In Finland</h4>
+              <p class="live-products__item-desc">Discover bachelor’s and master’s study opportunities, with work and post-study options outlined on the poster.</p>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="live-products__item">
+            <div class="live-products__item-media"><img src="images/Package4.jpeg" alt="Qatar work visa package poster" loading="lazy"></div>
+            <div class="live-products__item-body">
+              <span class="live-products__item-label">Work Abroad · Qatar</span>
+              <h4 class="live-products__item-name">Live, Work &amp; Earn In Qatar</h4>
+              <p class="live-products__item-desc">A Qatar work visa route for applicants ready to relocate. Review the requirements and fee shown on the poster.</p>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="live-products__item">
+            <div class="live-products__item-media"><img src="images/Package5.jpeg" alt="Morocco work visa package poster" loading="lazy"></div>
+            <div class="live-products__item-body">
+              <span class="live-products__item-label">Work Abroad · Morocco</span>
+              <h4 class="live-products__item-name">Live, Work &amp; Earn In Morocco</h4>
+              <p class="live-products__item-desc">A Morocco work visa route for skilled and unskilled applicants. See the documentation and fee details on the poster.</p>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="partners" id="partners">
+  <h2 class="partners__title reveal">Our Partners</h2>
+  <span class="partners__title-accent" aria-hidden="true"></span>
+
+  <div class="partners__grid">
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/applyboard-logo.jpg" alt="ApplyBoard" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/crestgate-capital-logo.jpeg" alt="Crestgate Capital" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/ed-logica-logo.jpg" alt="Ed Logica" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/fly-finance-logo.jpg" alt="Fly Finance" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/leverage-edu-logo.jpg" alt="Leverage Edu" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/mcast-logo.jpg" alt="MCAST" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/passage-logo.jpg" alt="Passage" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/seneca-logo.jpg" alt="Seneca" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/uofr-logo.jpg" alt="University of Regina" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/pimage19.jpeg" alt="Fly Connect Global partner" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/pimage20.jpeg" alt="Fly Connect Global partner" loading="lazy">
+    </div>
+    <div class="partners__item reveal">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/pimage21.jpeg" alt="Fly Connect Global partner" loading="lazy">
+    </div>
+  </div>
+
+  <div class="partners__marquee">
+    <div class="partners__marquee-track" id="partnersMarqueeTrack"></div>
+  </div>
+</section>
+
+<section class="accreditation" id="accreditation">
+  <div class="accreditation__intro reveal">
+    <h2 class="accreditation__title">Licensed And Accredited By</h2>
+    <p class="accreditation__subtitle">Recognized industry bodies that support our operating standards.</p>
+  </div>
+
+  <div class="accreditation__grid">
+    <div class="accreditation__badge reveal">
+      <div class="accreditation__ring" aria-hidden="true"></div>
+      <div class="accreditation__medallion">
+        <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/iata-logo.svg" alt="IATA accredited" loading="lazy">
+        <div class="accreditation__shine" aria-hidden="true"></div>
+      </div>
+      <span class="accreditation__label">IATA</span>
+    </div>
+
+    <div class="accreditation__badge reveal">
+      <div class="accreditation__ring" aria-hidden="true"></div>
+      <div class="accreditation__medallion">
+        <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/nanta-logo.svg" alt="NANTA accredited" loading="lazy">
+        <div class="accreditation__shine" aria-hidden="true"></div>
+      </div>
+      <span class="accreditation__label">NANTA</span>
+    </div>
+
+    <div class="accreditation__badge reveal">
+      <div class="accreditation__ring" aria-hidden="true"></div>
+      <div class="accreditation__medallion">
+        <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/ncaa-logo.svg" alt="NCAA accredited" loading="lazy">
+        <div class="accreditation__shine" aria-hidden="true"></div>
+      </div>
+      <span class="accreditation__label">NCAA</span>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="site-footer__main">
+    <div class="site-footer__brand">
+      <img src="https://raw.githubusercontent.com/Emekaeluem/flyconnectglobal/main/images/darklogo.png" alt="Fly Connect Global" class="site-footer__logo">
+      <p class="site-footer__location">Lagos, Nigeria</p>
+      <div class="site-footer__social">
+        <a href="#" class="site-footer__social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56z"/></svg>
+        </a>
+        <a href="#" class="site-footer__social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="#" class="site-footer__social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.25-1.5 1.55-1.5H16.7V3.7C16.4 3.66 15.4 3.58 14.24 3.58c-2.4 0-4.05 1.47-4.05 4.16V9.9H7.5V13h2.69v8z"/></svg>
+        </a>
+        <a href="#" class="site-footer__social-link" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82c-.9-.85-1.4-2.04-1.4-3.32h-3.2v13.6c0 1.36-1.1 2.46-2.46 2.46a2.46 2.46 0 0 1-2.46-2.46 2.46 2.46 0 0 1 2.46-2.46c.27 0 .53.04.77.12V10.5a5.7 5.7 0 0 0-.77-.05A5.7 5.7 0 0 0 4 16.15 5.7 5.7 0 0 0 9.54 21.8a5.7 5.7 0 0 0 5.7-5.7V9.3a8.5 8.5 0 0 0 4.76 1.45V7.55c-1.1 0-2.12-.35-2.94-.94a5.2 5.2 0 0 1-.46-.79z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="site-footer__col">
+      <h3 class="site-footer__heading">Services</h3>
+      <a href="/services#study" class="site-footer__link">Study Abroad</a>
+      <a href="/services#work" class="site-footer__link">Work &amp; Relocate</a>
+      <a href="/services#travel" class="site-footer__link">Visit &amp; Tourism</a>
+      <a href="/services#flights" class="site-footer__link">Book A Flight</a>
+      <a href="/services#business" class="site-footer__link">Business &amp; Investment</a>
+      <a href="/services#exchange" class="site-footer__link">Leadership &amp; Exchange</a>
+    </div>
+
+    <div class="site-footer__col">
+      <h3 class="site-footer__heading">Company</h3>
+      <a href="/about" class="site-footer__link">About</a>
+      <a href="/partner" class="site-footer__link">Partner</a>
+      <a href="/contact" class="site-footer__link">Contact</a>
+    </div>
+
+    <div class="site-footer__col">
+      <h3 class="site-footer__heading">Get Started</h3>
+      <a href="/find-my-route" class="site-footer__link">Find My Route</a>
+    </div>
+  </div>
+
+  <div class="site-footer__bottom">
+    <p class="site-footer__copyright">All Rights Reserved. Fly Connect Global &copy; 2026</p>
+    <div class="site-footer__bottom-links">
+      <a href="/privacy" class="site-footer__bottom-link">Privacy Policy</a>
+      <a href="/terms" class="site-footer__bottom-link">Legal</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="/flyconnect-ai.js" defer></script>
+<script>
+  (function () {
+    var preloader = document.getElementById('preloader');
+    function hide() {
+      if (!preloader || preloader.classList.contains('is-hidden')) return;
+      preloader.classList.add('is-hidden');
+      setTimeout(function () { preloader.remove(); }, 450);
+    }
+    if (document.readyState === 'complete') { hide(); }
+    else { window.addEventListener('load', hide); }
+    // Fallback: never leave visitors stuck on the spinner if a large asset stalls
+    setTimeout(hide, 8000);
+  })();
+</script>
 </body>
 </html>
