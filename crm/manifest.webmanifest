@@ -1,0 +1,14 @@
+{
+  "name": "Fly Connect CRM",
+  "short_name": "FC CRM",
+  "description": "Contacts, deals, WhatsApp conversations and follow-ups for Fly Connect Global.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f5fb",
+  "theme_color": "#0e206a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

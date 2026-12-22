@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e206a">
+  <meta name="application-name" content="Fly Connect CRM">
+  <title>Fly Connect CRM</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem("crm-theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <div id="demo-banner" class="demo-banner" hidden>
+    Demo mode: sample data saved in this browser. Add your Supabase keys to <code>crm/config.js</code> to go live.
+  </div>
+
+  <!-- Sign-in -->
+  <section id="login" class="login" hidden>
+    <form id="login-form" class="login-card">
+      <span class="logo logo-lg">FC</span>
+      <h1>Sign in to the CRM</h1>
+      <label>Email <input name="email" type="email" required autocomplete="username"></label>
+      <label>Password <input name="password" type="password" required autocomplete="current-password"></label>
+      <button type="submit" class="primary wide">Sign in</button>
+      <p id="login-error" class="error" hidden></p>
+    </form>
+  </section>
+
+  <div id="app" class="app" hidden>
+    <!-- Sidebar (desktop) -->
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="logo">FC</span>
+        <div><strong>Fly Connect</strong><small>CRM</small></div>
+      </div>
+      <nav class="nav" aria-label="Main">
+        <button type="button" data-view="dashboard" class="active">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" data-view="pipeline">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg>
+          <span>Pipeline</span>
+        </button>
+        <button type="button" data-view="contacts">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M16 4.5a4 4 0 0 1 0 7M22 21c0-3.1-2-5.7-5-6.6"/></svg>
+          <span>Contacts</span>
+        </button>
+        <button type="button" data-view="tasks">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m8 12 3 3 5-6"/></svg>
+          <span>Tasks</span>
+        </button>
+      </nav>
+      <div class="sidebar-foot">
+        <button type="button" class="ghost" id="theme-toggle">Toggle theme</button>
+        <button type="button" class="ghost" id="logout">Sign out</button>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="today"></p>
+          <h1 id="page-title">Dashboard</h1>
+        </div>
+        <button type="button" class="primary" id="new-btn">+ New <span id="new-label">deal</span></button>
+      </header>
+
+      <main>
+        <!-- Dashboard -->
+        <section data-panel="dashboard">
+          <h2 class="greeting" id="greeting"></h2>
+          <div class="stats" id="stats"></div>
+          <div class="dash-grid">
+            <div class="card-panel">
+              <h3>Due and overdue</h3>
+              <ul class="task-list" id="dash-tasks"></ul>
+            </div>
+            <div class="card-panel">
+              <h3>Pipeline by stage</h3>
+              <div id="dash-stages" class="bars"></div>
+            </div>
+            <div class="card-panel span-2">
+              <h3>Recent activity</h3>
+              <ul class="timeline" id="dash-activity"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Pipeline -->
+        <section data-panel="pipeline" hidden>
+          <div id="board" class="board"></div>
+        </section>
+
+        <!-- Contacts -->
+        <section data-panel="contacts" hidden>
+          <div class="split">
+            <div class="card-panel list-panel">
+              <input id="contact-search" class="search" type="search" placeholder="Search name, company, phone">
+              <ul id="contact-list" class="contact-list"></ul>
+            </div>
+            <div id="contact-detail" class="card-panel detail">
+              <p class="empty-block">Select a contact to see the full history.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tasks -->
+        <section data-panel="tasks" hidden>
+          <div id="task-groups"></div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Bottom navigation (phones) -->
+    <nav class="bottom-nav" aria-label="Main mobile">
+      <button type="button" data-view="dashboard" class="active">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        <span>Home</span>
+      </button>
+      <button type="button" data-view="pipeline">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg>
+        <span>Pipeline</span>
+      </button>
+      <button type="button" data-view="contacts">
+        <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M16 4.5a4 4 0 0 1 0 7M22 21c0-3.1-2-5.7-5-6.6"/></svg>
+        <span>Contacts</span>
+      </button>
+      <button type="button" data-view="tasks">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m8 12 3 3 5-6"/></svg>
+        <span>Tasks</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Shared dialog for creating and editing records -->
+  <dialog id="dlg" class="dlg">
+    <div class="dlg-head">
+      <h2 id="dlg-title"></h2>
+      <button type="button" class="icon" data-close aria-label="Close">&times;</button>
+    </div>
+    <div id="dlg-body"></div>
+  </dialog>
+
+  <p id="toast" class="toast" hidden></p>
+
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="demo-client.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
