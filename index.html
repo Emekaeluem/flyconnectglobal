@@ -8,31 +8,8 @@
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="/flyconnect-ai.css">
-<style>
-  #preloader {
-    position: fixed; inset: 0; z-index: 99999;
-    display: flex; align-items: center; justify-content: center;
-    background: #f7f5f1;
-    transition: opacity 0.4s ease, visibility 0.4s ease;
-  }
-  #preloader.is-hidden { opacity: 0; visibility: hidden; }
-  #preloader .spinner {
-    width: 48px; height: 48px;
-    border: 4px solid rgba(29, 29, 31, 0.15);
-    border-top-color: #1d1d1f;
-    border-radius: 50%;
-    animation: preloader-spin 0.9s linear infinite;
-  }
-  @keyframes preloader-spin { to { transform: rotate(360deg); } }
-  @media (prefers-reduced-motion: reduce) {
-    #preloader .spinner { animation-duration: 3s; }
-  }
-</style>
 </head>
 <body class="home-page">
-<div id="preloader" role="status" aria-label="Loading">
-  <div class="spinner"></div>
-</div>
 
 
 <section class="hero">
