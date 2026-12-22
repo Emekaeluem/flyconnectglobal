@@ -8,8 +8,31 @@
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="/flyconnect-ai.css">
+<style>
+  #preloader {
+    position: fixed; inset: 0; z-index: 99999;
+    display: flex; align-items: center; justify-content: center;
+    background: #f7f5f1;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+  }
+  #preloader.is-hidden { opacity: 0; visibility: hidden; }
+  #preloader .spinner {
+    width: 48px; height: 48px;
+    border: 4px solid rgba(29, 29, 31, 0.15);
+    border-top-color: #1d1d1f;
+    border-radius: 50%;
+    animation: preloader-spin 0.9s linear infinite;
+  }
+  @keyframes preloader-spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) {
+    #preloader .spinner { animation-duration: 3s; }
+  }
+</style>
 </head>
 <body class="home-page">
+<div id="preloader" role="status" aria-label="Loading">
+  <div class="spinner"></div>
+</div>
 
 
 <section class="hero">
@@ -46,10 +69,10 @@
         <a href="/contact" class="nav__link nav__link--plain">Contact</a>
         <a href="/partner" class="nav__link nav__link--plain">Partner</a>
 
-        <a href="/findmyroute" class="nav__cta nav__cta--mobile">Find My Route</a>
+        <a href="/find-my-route" class="nav__cta nav__cta--mobile">Find My Route</a>
       </div>
 
-      <a href="/findmyroute" class="nav__cta">Find My Route</a>
+      <a href="/find-my-route" class="nav__cta">Find My Route</a>
     </nav>
 
     <div class="hero__center">
@@ -328,7 +351,7 @@
         <p class="find-route__point-text">Get a higher chance of success with quality checks and AI technology</p>
       </div>
 
-      <a href="/findmyroute" class="find-route__btn">Find My Route</a>
+      <a href="/find-my-route" class="find-route__btn">Find My Route</a>
     </div>
 
     <div class="find-route__media reveal">
@@ -381,7 +404,7 @@
               <span class="live-products__item-label">Study Abroad · France</span>
               <h4 class="live-products__item-name">Study In France Without IELTS</h4>
               <p class="live-products__item-desc">Bachelor’s and master’s options in France without IELTS. See the age and academic criteria on the poster.</p>
-              <a href="/findmyroute" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="live-products__item">
@@ -390,7 +413,7 @@
               <span class="live-products__item-label">Study Abroad · United Kingdom</span>
               <h4 class="live-products__item-name">Study In The UK With Your Dependants</h4>
               <p class="live-products__item-desc">Explore the January 2027 MRes intake and the dependant route shown on this package poster.</p>
-              <a href="/findmyroute" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="live-products__item">
@@ -399,7 +422,7 @@
               <span class="live-products__item-label">Study Abroad · Finland</span>
               <h4 class="live-products__item-name">Study, Work &amp; Build Your Future In Finland</h4>
               <p class="live-products__item-desc">Discover bachelor’s and master’s study opportunities, with work and post-study options outlined on the poster.</p>
-              <a href="/findmyroute" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="live-products__item">
@@ -408,7 +431,7 @@
               <span class="live-products__item-label">Work Abroad · Qatar</span>
               <h4 class="live-products__item-name">Live, Work &amp; Earn In Qatar</h4>
               <p class="live-products__item-desc">A Qatar work visa route for applicants ready to relocate. Review the requirements and fee shown on the poster.</p>
-              <a href="/findmyroute" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="live-products__item">
@@ -417,7 +440,7 @@
               <span class="live-products__item-label">Work Abroad · Morocco</span>
               <h4 class="live-products__item-name">Live, Work &amp; Earn In Morocco</h4>
               <p class="live-products__item-desc">A Morocco work visa route for skilled and unskilled applicants. See the documentation and fee details on the poster.</p>
-              <a href="/findmyroute" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
+              <a href="/find-my-route" class="live-products__item-btn">Explore This Route <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
@@ -550,14 +573,14 @@
 
     <div class="site-footer__col">
       <h3 class="site-footer__heading">Get Started</h3>
-      <a href="/findmyroute" class="site-footer__link">Find My Route</a>
+      <a href="/find-my-route" class="site-footer__link">Find My Route</a>
     </div>
   </div>
 
   <div class="site-footer__bottom">
     <p class="site-footer__copyright">All Rights Reserved. Fly Connect Global &copy; 2026</p>
     <div class="site-footer__bottom-links">
-      <a href="/privacy-policy" class="site-footer__bottom-link">Privacy Policy</a>
+      <a href="/privacy" class="site-footer__bottom-link">Privacy Policy</a>
       <a href="/terms" class="site-footer__bottom-link">Legal</a>
     </div>
   </div>
