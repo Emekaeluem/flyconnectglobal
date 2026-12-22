@@ -11,7 +11,7 @@
 <meta property="og:title" content="Work &amp; Relocation | Fly Connect Global">
 <meta property="og:description" content="Build your career abroad. Understand international work and relocation pathways with Fly Connect Global.">
 <meta property="og:url" content="https://www.flyconnectglobal.com/work-relocation">
-<meta property="og:image" content="https://www.flyconnectglobal.com/images/Team.jpeg">
+<meta property="og:image" content="https://www.flyconnectglobal.com/images/Team-clean.jpeg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600&display=swap">
@@ -31,7 +31,7 @@
   .wr-head { max-width: 760px; margin-bottom: 64px; }
   .wr-head h2 { font-size: clamp(2.1rem, 3.8vw, 3.2rem); line-height: 1.08; margin-bottom: 20px; }
   .wr-head p { color: var(--muted); font-size: 1.05rem; }
-  .wr-sec { padding: 120px 0; }
+  .wr-sec { padding: clamp(72px, 9vw, 120px) 0; }
   .wr-sec--soft { background: var(--soft); }
   .wr-sec--navy { background: var(--navy); color: var(--white); }
   .wr-sec--navy h2, .wr-sec--navy h3 { color: var(--white); }
@@ -83,13 +83,14 @@
   /* audiences */
   .aud-wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 80px; align-items: start; }
   .aud-list { list-style: none; display: grid; gap: 0; }
-  .aud { display: grid; grid-template-columns: 22px 1fr; gap: 18px; padding: 26px 0; border-top: 1px solid rgba(255,255,255,.16); }
-  .aud__dot { width: 12px; height: 12px; border-radius: 50%; background: var(--gold); margin-top: 9px; }
+  .aud { position: relative; padding: 26px 0 26px 40px; border-top: 1px solid rgba(255,255,255,.16); }
+  .aud__dot { position: absolute; left: 0; top: 34px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
+  .aud p { max-width: 52ch; }
   .aud h3 { font-size: 1.25rem; color: var(--white); margin-bottom: 8px; }
   .aud p { color: rgba(255,255,255,.8); font-size: .98rem; }
   .aud-closing { margin-top: 36px; padding: 32px; border-radius: 20px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); }
   .aud-closing p { font-family: var(--display); font-size: 1.25rem; color: var(--white); line-height: 1.5; }
-  .aud-media { position: relative; min-height: 560px; }
+  .aud-media { position: relative; min-height: 460px; }
   .aud-media img { position: absolute; border-radius: 20px; object-fit: cover; box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
   .aud-media__a { left: 0; top: 0; width: 66%; aspect-ratio: 4 / 5; }
   .aud-media__b { right: 0; top: 18%; width: 48%; aspect-ratio: 1 / 1; border: 6px solid var(--navy); animation: wr-bob 8s ease-in-out infinite; }
@@ -148,7 +149,8 @@
     .svc-grid { grid-template-columns: 1fr 1fr; }
     .tl { grid-template-columns: 1fr 1fr; gap: 48px 24px; }
     .tl::before { display: none; }
-    .aud-media { min-height: 480px; }
+    .aud-media { min-height: 400px; }
+    .aud-list { max-width: 640px; }
   }
   @media (max-width: 720px) {
     .wr-sec { padding: 88px 0; }
@@ -164,7 +166,11 @@
     .tl__step { padding: 0 0 36px 52px; border-left: 1px solid var(--line); margin-left: 14px; }
     .tl__step:last-child { border-left-color: transparent; padding-bottom: 0; }
     .tl__step::before { position: absolute; left: -16px; top: 0; margin: 0; }
-    .aud-media { min-height: 420px; }
+    .aud-media { min-height: 340px; }
+    .aud-media__a { width: 60%; }
+    .aud-media__c { width: 56%; }
+    .aud-media__b { width: 44%; }
+    .why-hero img { aspect-ratio: 16 / 11; }
     .wr-btn { width: 100%; justify-content: center; }
     .wr-hero__actions, .final__actions { flex-direction: column; }
     .faq summary { font-size: 1.05rem; padding-right: 40px; }
@@ -195,7 +201,7 @@
         <a class="wr-btn wr-btn--ink" href="/contact">Speak With an Advisor</a>
       </div>
       <div class="wr-stage wr-rise wr-rise--3">
-        <img class="wr-stage__main" src="images/Team.jpeg" alt="Fly Connect Global advisers reviewing documents with colleagues around a laptop">
+        <img class="wr-stage__main" src="images/Team-clean.jpeg" alt="Fly Connect Global advisers reviewing documents with colleagues around a laptop">
         <div class="wr-float wr-float--a"><img src="images/Woman_holding_visa_in_graduation%E2%80%A6_2K_20260910083620.jpeg" alt="A graduate holding a visa"></div>
         <div class="wr-float wr-float--b"><img src="images/Holding_passport_with_Canada_lan%E2%80%A6_2K_20260910084130.jpeg" alt="A family holding Canadian passports in front of a house"></div>
       </div>
@@ -284,7 +290,7 @@
       <div class="why-hero reveal">
         <span class="wr-eyebrow wr-eyebrow--light">Why Fly Connect Global</span>
         <h2 id="why-title">More Clarity. Better Preparation. Confident Decisions.</h2>
-        <img src="images/Team.jpeg" alt="Fly Connect Global advisers working through documents with a colleague" loading="lazy">
+        <img src="images/Team-clean.jpeg" alt="Fly Connect Global advisers working through documents with a colleague" loading="lazy">
       </div>
       <ul class="why-list">
 <li class="why reveal"><h3>Personalised Guidance</h3><p>We take time to understand your background and goals before discussing possible pathways.</p></li>
