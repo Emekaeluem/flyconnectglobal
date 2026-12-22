@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore international and local flight booking support, student travel, family and group bookings, corporate ticketing and hotel reservations with Fly Connect Global.">
+<title>Book Flights with Fly Connect Global | International &amp; Group Travel</title>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="book-flight.css">
+<link rel="stylesheet" href="/flyconnect-ai.css">
+</head>
+<body class="bf-page">
+
+<header class="bf-hero" id="top">
+  <nav class="nav" aria-label="Main Navigation"><a href="/" class="nav__logo"><img src="images/lightlogo.png" alt="Fly Connect Global"></a><button class="nav__toggle" id="navToggle" aria-label="Open Menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button><div class="nav__menu" id="navMenu"><a href="/" class="nav__link nav__link--plain">Home</a><a href="/about" class="nav__link nav__link--plain">About</a><a href="/services" class="nav__link nav__link--plain">Services</a><a href="/partner" class="nav__link nav__link--plain">Partner</a><a href="/contact" class="nav__link nav__link--plain">Contact</a><a href="/find-my-route" class="nav__cta nav__cta--mobile">Find My Route</a></div><a href="/find-my-route" class="nav__cta">Find My Route</a></nav>
+
+  <img class="bf-hero__img" src="images/book-flight-hero.jpg" alt="A commercial aircraft climbing above the clouds at sunrise" fetchpriority="high">
+  <div class="bf-hero__shade" aria-hidden="true"></div>
+
+  <div class="bf-hero__inner">
+    <div class="bf-hero__copy" data-reveal>
+      <span class="bf-eyebrow bf-eyebrow--light">Fly Connect Global | Flights &amp; Travel</span>
+      <h1>Your Journey Begins With the <em>Right Flight.</em></h1>
+      <p>Wherever life takes you, let your journey start with confidence. Explore flight options, compare the details that matter and get the support you need to plan your next trip.</p>
+      <div class="bf-hero__actions">
+        <a class="bf-button bf-button--gold" href="#search">Explore Flight Options <span aria-hidden="true">↓</span></a>
+        <a class="bf-button bf-button--ghost" href="/contact">Talk to Our Travel Team</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="bf-search-wrap" id="search">
+    <div class="bf-panel" data-reveal>
+      <div class="bf-tabs" role="tablist" aria-label="Travel services">
+        <button type="button" role="tab" class="bf-tab is-active" aria-selected="true" aria-controls="bf-panel-flights" id="tab-flights" data-tab="flights">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13.5 21 6.2a1.2 1.2 0 0 1 1.6 1.3l-.4 1.4-6.6 2.6-4.2 6.6-1.7.3-.3-1.9 3.1-7.2-3.9 1.5"/></svg>
+          Flights
+        </button>
+        <button type="button" role="tab" class="bf-tab" aria-selected="false" aria-controls="bf-panel-flights" id="tab-hotels" data-tab="hotels">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V6M3 14h18v6M21 14v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="10" r="1.6"/></svg>
+          Hotels
+        </button>
+        <button type="button" role="tab" class="bf-tab" aria-selected="false" aria-controls="bf-panel-flights" id="tab-status" data-tab="status">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Flight Status
+        </button>
+        <button type="button" role="tab" class="bf-tab" aria-selected="false" aria-controls="bf-panel-flights" id="tab-charter" data-tab="charter">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16.5 20 9l-2 3.5 2 3.5-16-2z"/></svg>
+          Charter Flights
+        </button>
+      </div>
+
+      <div class="bf-panel__body" id="bf-panel-flights" role="tabpanel" aria-labelledby="tab-flights">
+        <!-- Flights search -->
+        <div data-pane="flights">
+          <div class="bf-trip-type" role="radiogroup" aria-label="Flight type">
+            <label><input type="radio" name="tripType" value="round" checked><span>Round Trip</span></label>
+            <label><input type="radio" name="tripType" value="oneway"><span>One Way</span></label>
+            <label><input type="radio" name="tripType" value="multi"><span>Multi-City</span></label>
+          </div>
+
+          <form class="bf-search" id="flight-search" novalidate>
+            <div class="bf-field bf-field--from">
+              <label for="from">Departure City</label>
+              <div class="bf-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg><input id="from" name="from" type="text" placeholder="Where are you flying from?" autocomplete="off"></div>
+            </div>
+
+            <button type="button" class="bf-swap" id="swap" aria-label="Swap departure and destination cities">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>
+            </button>
+
+            <div class="bf-field bf-field--to">
+              <label for="to">Destination City</label>
+              <div class="bf-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg><input id="to" name="to" type="text" placeholder="Where would you like to go?" autocomplete="off"></div>
+            </div>
+
+            <div class="bf-field bf-field--sm">
+              <label for="depart">Departure Date</label>
+              <div class="bf-input"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><input id="depart" name="depart" type="date"></div>
+            </div>
+
+            <div class="bf-field bf-field--sm" id="return-field">
+              <label for="return">Return Date</label>
+              <div class="bf-input"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><input id="return" name="return" type="date"></div>
+            </div>
+
+            <div class="bf-field bf-field--sm">
+              <label for="passengers">Passengers</label>
+              <div class="bf-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                <select id="passengers" name="passengers">
+                  <option selected>1 Adult</option>
+                  <option>2 Adults</option>
+                  <option>3 Adults</option>
+                  <option>4 Adults</option>
+                  <option>1 Adult, 1 Child</option>
+                  <option>Group (5 or more)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="bf-field bf-field--sm">
+              <label for="cabin">Cabin Class</label>
+              <div class="bf-input"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+                <select id="cabin" name="cabin">
+                  <option selected>Economy</option>
+                  <option>Premium Economy</option>
+                  <option>Business Class</option>
+                  <option>First Class</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="bf-search__submit">
+              <button type="submit" class="bf-button bf-button--navy wide">Search Flights</button>
+            </div>
+          </form>
+          <p class="bf-notice" id="search-notice" role="status" aria-live="polite" hidden></p>
+
+          <div class="bf-shortcuts">
+            <a href="#my-bookings" class="bf-shortcut">
+              <span class="bf-shortcut__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg></span>
+              <span><strong>My Bookings</strong><small>Manage your flight booking.</small></span>
+              <em class="bf-badge">Not yet connected</em>
+            </a>
+            <a href="#flight-status" class="bf-shortcut">
+              <span class="bf-shortcut__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <span><strong>Flight Status</strong><small>Stay informed about your journey.</small></span>
+              <em class="bf-badge">Not yet connected</em>
+            </a>
+            <a href="#charter" class="bf-shortcut">
+              <span class="bf-shortcut__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16.5 20 9l-2 3.5 2 3.5-16-2z"/></svg></span>
+              <span><strong>Charter Flights</strong><small>Explore private and group charter travel options.</small></span>
+              <em class="bf-badge">Enquiry only</em>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hotels -->
+        <div data-pane="hotels" hidden>
+          <h2 class="bf-pane-title">Hotel reservations</h2>
+          <p>Our team supports hotel and accommodation enquiries that fit your destination, location preferences and travel plans.</p>
+          <a class="bf-button bf-button--navy" href="#quote">Request Hotel Support</a>
+        </div>
+
+        <!-- Flight status -->
+        <div data-pane="status" hidden>
+          <h2 class="bf-pane-title" id="flight-status">Flight status</h2>
+          <p>Live flight status tracking isn't connected to this page yet. For now, please contact our team about your flight.</p>
+          <a class="bf-button bf-button--navy" href="/contact">Contact Our Team</a>
+        </div>
+
+        <!-- Charter -->
+        <div data-pane="charter" hidden>
+          <h2 class="bf-pane-title" id="charter">Charter flight enquiries</h2>
+          <p>For groups or organisations exploring private and charter travel, share your requirements and our team will respond through your preferred contact.</p>
+          <a class="bf-button bf-button--navy" href="#quote">Make a Charter Enquiry</a>
+        </div>
+        <span id="my-bookings" class="bf-anchor"></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Introduction -->
+  <section class="bf-intro" aria-labelledby="bf-intro-title">
+    <div class="bf-intro__copy" data-reveal>
+      <span class="bf-eyebrow">Travel with greater clarity</span>
+      <h2 id="bf-intro-title">Book the Trip, <em>Not Just the Fare.</em></h2>
+      <p>Finding the right flight involves more than choosing the lowest price.</p>
+      <p>Travel dates, baggage allowance, transit requirements, airline policies and hotel location can all influence the quality and overall cost of your journey.</p>
+      <p>At Fly Connect Global, we help you look beyond the ticket price. Our travel team considers the details that matter so you can make more informed booking decisions.</p>
+      <p>Whether you're travelling for education, business, family or leisure, we help you bring your travel plans together.</p>
+      <ul class="bf-checks">
+        <li>Travel options aligned with your plans.</li>
+        <li>Clearer understanding of fare conditions.</li>
+        <li>Support for individual and group travel.</li>
+        <li>Flight and accommodation coordination.</li>
+      </ul>
+      <a class="bf-button bf-button--navy" href="#services">Discover Our Travel Support</a>
+    </div>
+    <div class="bf-intro__visual" data-reveal>
+      <img class="bf-intro__img bf-intro__img--main" src="images/lady.png" alt="Professional woman travelling for work, working on her laptop" loading="lazy">
+      <img class="bf-intro__img bf-intro__img--float" src="images/people.jpeg" alt="Students celebrating together over a study session" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="bf-services" id="services" aria-labelledby="bf-services-title">
+    <div class="bf-section-head" data-reveal>
+      <span class="bf-eyebrow">Flight booking services</span>
+      <h2 id="bf-services-title">Every Journey. <em>The Right Travel Support.</em></h2>
+      <p>From individual journeys to coordinated group travel, we support different travel needs with practical booking assistance.</p>
+    </div>
+    <div class="bf-bento">
+      <article class="bf-card bf-card--feature" data-reveal>
+        <span class="bf-card__num">01</span>
+        <h3>International Flight Booking</h3>
+        <p>Explore international flight options for your next journey. We help you compare available options and consider travel dates, airline conditions, baggage and transit requirements.</p>
+        <a href="#quote">Explore Flight Support <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="bf-card" data-reveal>
+        <span class="bf-card__num">02</span>
+        <h3>Local &amp; Regional Flights</h3>
+        <p>Planning a journey within Nigeria or across regional destinations? Get support exploring suitable flight options for your travel plans.</p>
+        <a href="#quote">Explore Flight Support <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="bf-card" data-reveal>
+        <span class="bf-card__num">03</span>
+        <h3>Student Flight Booking</h3>
+        <p>Planning to travel for your studies? We help students coordinate their flight plans around school schedules, visa timelines, arrival dates, baggage considerations and accommodation needs.</p>
+        <a href="#quote">Explore Student Travel <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="bf-card" data-reveal>
+        <span class="bf-card__num">04</span>
+        <h3>Family &amp; Group Travel</h3>
+        <p>Travelling with family, friends or a larger group? We support coordinated flight enquiries and help bring your travel arrangements together.</p>
+        <a href="#quote">Plan Group Travel <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="bf-card" data-reveal>
+        <span class="bf-card__num">05</span>
+        <h3>Corporate Flight Booking</h3>
+        <p>For companies and organisations coordinating employee travel, meetings, conferences and business trips, we provide travel booking support tailored to your requirements.</p>
+        <a href="#quote">Explore Corporate Travel <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="bf-card bf-card--wide" data-reveal>
+        <span class="bf-card__num">06</span>
+        <h3>Hotel Reservations</h3>
+        <p>Your accommodation is an important part of the journey. We provide support exploring hotel and accommodation options that fit your travel plans, location preferences and budget.</p>
+        <a href="#quote">Explore Hotel Support <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section class="bf-destinations" aria-labelledby="bf-dest-title">
+    <div class="bf-section-head" data-reveal>
+      <span class="bf-eyebrow">Your next destination</span>
+      <h2 id="bf-dest-title">Where Would You <em>Like to Go?</em></h2>
+      <p>Every destination has a different reason to visit. Whether you're travelling to study, work, reconnect with loved ones or explore somewhere new, start with a clear travel plan.</p>
+    </div>
+    <div class="bf-dest-grid">
+      <a class="bf-dest bf-dest--europe" href="#quote" data-reveal>
+        <span class="bf-dest__region">Europe</span>
+        <span class="bf-dest__caption">Study, culture and city breaks across the continent.</span>
+        <span class="bf-dest__cta">Explore Destination <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="bf-dest bf-dest--na" href="#quote" data-reveal>
+        <span class="bf-dest__region">North America</span>
+        <span class="bf-dest__caption">Education, family visits and business travel.</span>
+        <span class="bf-dest__cta">Explore Destination <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="bf-dest bf-dest--africa" href="#quote" data-reveal>
+        <span class="bf-dest__region">Africa</span>
+        <span class="bf-dest__caption">Local and regional journeys across the continent.</span>
+        <span class="bf-dest__cta">Explore Destination <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="bf-dest bf-dest--me" href="#quote" data-reveal>
+        <span class="bf-dest__region">Middle East</span>
+        <span class="bf-dest__caption">Business, transit and travel for work and family.</span>
+        <span class="bf-dest__cta">Explore Destination <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="bf-dest bf-dest--asia" href="#quote" data-reveal>
+        <span class="bf-dest__region">Asia</span>
+        <span class="bf-dest__caption">Study, work and exploration across the region.</span>
+        <span class="bf-dest__cta">Explore Destination <span aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+    <p class="bf-fineprint">These are destination discovery cards, not confirmed bookable flight listings. Fares, routes and availability are not shown here.</p>
+  </section>
+
+  <!-- Purpose -->
+  <section class="bf-purpose" aria-labelledby="bf-purpose-title">
+    <div class="bf-section-head bf-section-head--light" data-reveal>
+      <span class="bf-eyebrow bf-eyebrow--light">More than a ticket</span>
+      <h2 id="bf-purpose-title">One Journey. <em>Many Reasons to Fly.</em></h2>
+      <p>Different journeys come with different priorities. A student travelling for university, a family visiting loved ones and a business professional attending a conference may each need different kinds of travel support.</p>
+    </div>
+    <div class="bf-purpose__grid">
+      <article class="bf-exp" data-reveal>
+        <img src="images/people.jpeg" alt="Students studying together" loading="lazy">
+        <div><span class="bf-card__num">01</span><h3>Study Abroad Travel</h3><p>Coordinate your flight plans with your academic calendar, travel documentation and intended arrival arrangements.</p></div>
+      </article>
+      <article class="bf-exp" data-reveal>
+        <span class="bf-exp__icon" aria-hidden="true">♡</span>
+        <div><span class="bf-card__num">02</span><h3>Family &amp; Leisure Travel</h3><p>Make room for memorable experiences with travel support for holidays, family visits and personal getaways.</p></div>
+      </article>
+      <article class="bf-exp" data-reveal>
+        <img src="images/services-professional.png" alt="Professional travelling for business" loading="lazy">
+        <div><span class="bf-card__num">03</span><h3>Business Travel</h3><p>Plan travel around professional meetings, conferences, trade events and corporate engagements.</p></div>
+      </article>
+      <article class="bf-exp" data-reveal>
+        <img src="images/services-team.png" alt="Colleagues planning travel on a laptop" loading="lazy">
+        <div><span class="bf-card__num">04</span><h3>Group &amp; Organisational Travel</h3><p>Bring people together with coordinated travel planning for teams, schools, families and organisations.</p></div>
+      </article>
+      <article class="bf-exp" data-reveal>
+        <span class="bf-exp__icon" aria-hidden="true">⌂</span>
+        <div><span class="bf-card__num">05</span><h3>Relocation Journeys</h3><p>Plan the flight arrangements connected to your international relocation journey.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Compare -->
+  <section class="bf-compare" aria-labelledby="bf-compare-title">
+    <div class="bf-compare__visual" data-reveal>
+      <img src="images/book-flight-poster.jpg" alt="An aircraft taking off against a clear blue sky" loading="lazy">
+      <div class="bf-compare__float"><span>Complete journey</span><strong>Not just the price</strong></div>
+    </div>
+    <div class="bf-compare__copy" data-reveal>
+      <span class="bf-eyebrow">Before you book</span>
+      <h2 id="bf-compare-title">The Best Flight Is About <em>More Than the Price.</em></h2>
+      <p>A flight that looks affordable at first may not always be the best fit for your journey. Before confirming a ticket, consider the details that can affect your overall travel experience.</p>
+      <ul class="bf-detail-list">
+        <li><strong>Fare rules</strong><span>Understand the conditions attached to your selected fare, including change and cancellation policies.</span></li>
+        <li><strong>Baggage allowance</strong><span>Check the baggage allowance and any additional charges that may apply.</span></li>
+        <li><strong>Transit requirements</strong><span>Some connecting routes may involve additional visa or transit requirements. Check the relevant rules before confirming your journey.</span></li>
+        <li><strong>Flight timing</strong><span>Consider departure and arrival times, layovers and connection durations.</span></li>
+        <li><strong>Passenger details</strong><span>Passenger names should match the relevant travel documents.</span></li>
+        <li><strong>Accommodation</strong><span>Consider the location of your hotel or accommodation in relation to your travel purpose and arrival arrangements.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="bf-process" aria-labelledby="bf-process-title">
+    <div class="bf-section-head" data-reveal>
+      <span class="bf-eyebrow">Simple. Clear. Personal.</span>
+      <h2 id="bf-process-title">From Your Travel Plan to <em>Your Next Boarding Pass.</em></h2>
+      <p>We help you organise your travel requirements and understand the important details before confirming your arrangements.</p>
+    </div>
+    <ol class="bf-steps">
+      <li data-reveal><span class="bf-steps__num">01</span><h3>Share your travel plan</h3><p>Tell us your departure city, destination, preferred dates, number of travellers and any special requirements.</p></li>
+      <li data-reveal><span class="bf-steps__num">02</span><h3>Explore available options</h3><p>We help review suitable options based on your travel requirements, preferences and available information.</p></li>
+      <li data-reveal><span class="bf-steps__num">03</span><h3>Review the details</h3><p>Consider fare rules, baggage, timing, transit arrangements, accommodation and other relevant booking conditions.</p></li>
+      <li data-reveal><span class="bf-steps__num">04</span><h3>Confirm your arrangements</h3><p>Once the details have been reviewed, the applicable booking, payment and ticketing arrangements can be confirmed through the appropriate process.</p></li>
+    </ol>
+  </section>
+
+  <!-- Support options -->
+  <section class="bf-support" aria-labelledby="bf-support-title">
+    <div class="bf-section-head" data-reveal>
+      <h2 id="bf-support-title">The Support Your <em>Journey Needs.</em></h2>
+    </div>
+    <div class="bf-support__grid">
+      <article data-reveal><h3>Flight quote</h3><p>For travellers who want to explore flight options before deciding.</p></article>
+      <article data-reveal><h3>Student travel booking</h3><p>For students coordinating international travel around academic and arrival plans.</p></article>
+      <article data-reveal><h3>Family &amp; group bookings</h3><p>For families, friends and groups coordinating their journeys.</p></article>
+      <article data-reveal><h3>Corporate travel</h3><p>For companies and organisations managing business travel.</p></article>
+      <article data-reveal><h3>Hotel support</h3><p>For travellers who need help exploring suitable accommodation.</p></article>
+      <article data-reveal><h3>Charter travel enquiries</h3><p>For groups or organisations exploring charter flight arrangements.</p></article>
+    </div>
+  </section>
+
+  <!-- Reminders -->
+  <section class="bf-reminders" aria-labelledby="bf-remind-title">
+    <div class="bf-section-head" data-reveal>
+      <span class="bf-eyebrow">Before you fly</span>
+      <h2 id="bf-remind-title">A Few Things to Know <em>Before You Fly.</em></h2>
+      <p>A well-prepared journey starts with accurate information and a clear understanding of your booking conditions.</p>
+    </div>
+    <div class="bf-reminders__grid">
+      <article data-reveal><span class="bf-reminders__num">01</span><h3>Fares and availability</h3><p>Flight fares and availability can change until ticketing is completed.</p></article>
+      <article data-reveal><span class="bf-reminders__num">02</span><h3>Passenger information</h3><p>Passenger names and details must be accurate and consistent with travel documents.</p></article>
+      <article data-reveal><span class="bf-reminders__num">03</span><h3>Transit and entry requirements</h3><p>Travellers should confirm applicable visa, transit, vaccination and entry requirements before departure.</p></article>
+      <article data-reveal><span class="bf-reminders__num">04</span><h3>Refunds and changes</h3><p>Refund and change conditions depend on the airline, fare class and applicable booking terms.</p></article>
+      <article data-reveal><span class="bf-reminders__num">05</span><h3>Visa and ticket refunds</h3><p>Visa refusal does not automatically make a flight ticket refundable. Review the applicable airline and fare conditions before purchasing.</p></article>
+      <article data-reveal><span class="bf-reminders__num">06</span><h3>Travel documents</h3><p>Ensure your passport and other required travel documents meet the requirements of your destination and transit countries.</p></article>
+    </div>
+  </section>
+
+  <!-- Enquiry form -->
+  <section class="bf-quote" id="quote" aria-labelledby="bf-quote-title">
+    <div class="bf-quote__copy" data-reveal>
+      <span class="bf-eyebrow">Let's plan your next journey</span>
+      <h2 id="bf-quote-title">Tell Us <em>Where You're Going.</em></h2>
+      <p>Share the essentials of your trip and our team can review your requirements to help identify the appropriate next step.</p>
+      <p class="bf-muted">Whether you need a flight quote, hotel support or help coordinating a group journey, tell us what you're planning.</p>
+      <div class="bf-privacy" role="note">
+        <strong>Please don't send sensitive documents here.</strong>
+        <p>Do not send passport numbers, BVN or NIN, bank details or statements, passport uploads, full home addresses or dates of birth through this form.</p>
+      </div>
+    </div>
+
+    <form class="bf-quote__form" id="quote-form" data-reveal novalidate>
+      <h3>Request a Flight Quote</h3>
+      <fieldset>
+        <legend>Contact details</legend>
+        <div class="bf-row">
+          <label>First name <input name="first" type="text" autocomplete="given-name"></label>
+          <label>Last name <input name="last" type="text" autocomplete="family-name"></label>
+        </div>
+        <div class="bf-row">
+          <label>Email address <input name="email" type="email" autocomplete="email"></label>
+          <label>WhatsApp number <input name="whatsapp" type="tel" autocomplete="tel" placeholder="+234…"></label>
+        </div>
+        <label>Current location <input name="location" type="text" autocomplete="address-level2"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Trip information</legend>
+        <div class="bf-row">
+          <label>Trip type
+            <select name="trip"><option>Return</option><option>One-way</option><option>Multi-city</option></select>
+          </label>
+          <label>Number of travellers <input name="travellers" type="number" min="1" value="1"></label>
+        </div>
+        <div class="bf-row">
+          <label>Departure city <input name="from" type="text"></label>
+          <label>Destination city <input name="to" type="text"></label>
+        </div>
+        <div class="bf-row">
+          <label>Departure date or preferred month <input name="depart" type="text" placeholder="e.g. March 2027"></label>
+          <label>Return date, if applicable <input name="return" type="text"></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Travel preferences</legend>
+        <div class="bf-row">
+          <label>Cabin preference
+            <select name="cabin"><option>Economy</option><option>Premium Economy</option><option>Business Class</option><option>First Class</option><option>No preference</option></select>
+          </label>
+          <label>Broad travel budget range
+            <select name="budget"><option>Prefer not to say</option><option>Under ₦500,000</option><option>₦500,000 – ₦1,500,000</option><option>₦1,500,000 – ₦3,000,000</option><option>Above ₦3,000,000</option></select>
+          </label>
+        </div>
+        <div class="bf-row">
+          <label>Hotel requirement
+            <select name="hotel"><option>Not needed</option><option>Yes, please help</option><option>Not sure yet</option></select>
+          </label>
+          <label>Visa or travel support requirement
+            <select name="visa"><option>No</option><option>Yes</option><option>Not sure yet</option></select>
+          </label>
+        </div>
+        <label>Date flexibility
+          <select name="flex"><option>Fixed dates</option><option>Flexible by a few days</option><option>Flexible by weeks</option></select>
+        </label>
+        <label>Additional notes <textarea name="notes" rows="3"></textarea></label>
+      </fieldset>
+
+      <label class="bf-consent"><input type="checkbox" name="consent" required>
+        <span>I consent to Fly Connect Global contacting me about this enquiry by email, phone or WhatsApp. I understand that this is an advisory and booking-support enquiry and does not guarantee flight availability, a specific fare, ticket issuance, visa approval or any immigration outcome.</span>
+      </label>
+
+      <button type="submit" class="bf-button bf-button--navy wide">Submit Flight Enquiry</button>
+      <p class="bf-notice" id="quote-notice" role="status" aria-live="polite" hidden></p>
+    </form>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bf-faq" aria-labelledby="bf-faq-title">
+    <div class="bf-section-head" data-reveal>
+      <h2 id="bf-faq-title">Questions Before <em>You Take Off.</em></h2>
+    </div>
+    <div class="bf-faq__list" data-reveal>
+      <details><summary>Can I request only a flight quote?</summary><p>Yes. You can enquire about flight options alone, hotel support alone or both, depending on your travel needs.</p></details>
+      <details><summary>Can Fly Connect Global help students book flights?</summary><p>Yes. We support student travel planning, including coordination around school schedules, visa timelines, arrival arrangements, baggage and accommodation needs.</p></details>
+      <details><summary>Are flight fares guaranteed after receiving a quote?</summary><p>No. Fares and availability can change until ticketing has been completed.</p></details>
+      <details><summary>Can I request a group booking?</summary><p>Yes. We support flight enquiries for families, teams, schools, delegations and other groups.</p></details>
+      <details><summary>Do you provide hotel reservations?</summary><p>Yes. We provide hotel and accommodation support to help travellers explore options that suit their destination, location preferences and travel plans.</p></details>
+      <details><summary>Can companies use your flight-booking services?</summary><p>Yes. Companies can enquire about corporate ticketing, traveller coordination, hotel support and quotation handling.</p></details>
+      <details><summary>Can I book a one-way flight?</summary><p>Yes. You can enquire about one-way, return and multi-city travel arrangements.</p></details>
+      <details><summary>Can I change my ticket after booking?</summary><p>Changes depend on the airline, ticket type and fare conditions. Review the applicable terms before purchasing.</p></details>
+      <details><summary>Can I get a refund if I cancel my flight?</summary><p>Refund eligibility depends on the airline's policies, ticket conditions and applicable circumstances.</p></details>
+      <details><summary>Does a flight booking guarantee visa approval?</summary><p>No. A flight booking does not guarantee visa approval or entry into a destination country. Visa and entry decisions are made by the relevant authorities.</p></details>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="bf-final" aria-labelledby="bf-final-title">
+    <img class="bf-final__bg" src="images/book-flight-poster.jpg" alt="" aria-hidden="true" loading="lazy">
+    <div class="bf-final__inner" data-reveal>
+      <span class="bf-eyebrow bf-eyebrow--light">Your next journey starts here</span>
+      <h2 id="bf-final-title">Ready for Your <em>Next Destination?</em></h2>
+      <p>Whether you're travelling for education, business, family or leisure, let's help you bring the important details of your journey together.</p>
+      <p>Tell us where you're going and what you need. We'll help you understand the next step.</p>
+      <div class="bf-hero__actions">
+        <a class="bf-button bf-button--gold" href="#quote">Request a Flight Quote</a>
+        <a class="bf-button bf-button--ghost" href="/contact">Speak With Our Travel Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disclaimer -->
+  <section class="bf-disclaimer" aria-labelledby="bf-disc-title">
+    <h2 id="bf-disc-title">Important information</h2>
+    <p>Fly Connect Global provides travel advisory, flight quotation, booking assistance, hotel reservation and travel coordination services.</p>
+    <p>Flight availability, fares, ticketing, refunds, cancellations, changes and other booking conditions are subject to the relevant airline, accommodation provider and service provider policies.</p>
+    <p>Visa, transit and entry decisions are made by the relevant government and immigration authorities.</p>
+    <p>Fly Connect Global does not guarantee specific flight availability, ticket prices, visa approval or entry clearance.</p>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="site-footer__main"><div class="site-footer__brand"><img src="images/darklogo.png" alt="Fly Connect Global" class="site-footer__logo"><p class="site-footer__location">Lagos, Nigeria</p></div><div class="site-footer__col"><h3 class="site-footer__heading">Services</h3><a href="/services#study" class="site-footer__link">Study Abroad</a><a href="/services#work" class="site-footer__link">Work &amp; Relocate</a><a href="/services#travel" class="site-footer__link">Visit &amp; Tourism</a><a href="/book-flight" class="site-footer__link">Book A Flight</a><a href="/services#business" class="site-footer__link">Business &amp; Investment</a><a href="/services#exchange" class="site-footer__link">Leadership &amp; Exchange</a></div><div class="site-footer__col"><h3 class="site-footer__heading">Company</h3><a href="/about" class="site-footer__link">About</a><a href="/partner" class="site-footer__link">Partner</a><a href="/contact" class="site-footer__link">Contact</a></div><div class="site-footer__col"><h3 class="site-footer__heading">Get Started</h3><a href="/find-my-route" class="site-footer__link">Find My Route</a></div></div><div class="site-footer__bottom"><p class="site-footer__copyright">All Rights Reserved. Fly Connect Global &copy; 2026</p><div class="site-footer__bottom-links"><a href="/privacy" class="site-footer__bottom-link">Privacy Policy</a><a href="/terms" class="site-footer__bottom-link">Legal</a></div></div></footer>
+
+<script src="script.js"></script>
+<script src="/flyconnect-ai.js" defer></script>
+<script src="book-flight.js" defer></script>
+</body>
+</html>
