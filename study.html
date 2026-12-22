@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Abroad — Fly Connect Global</title>
+<meta name="description" content="Study abroad with Fly Connect Global: choose a destination, understand admission requirements and prepare your study visa with expert guidance.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/flyconnect-ai.css">
+<style>
+  .st-hero { position: relative; min-height: 88svh; display: flex; align-items: flex-end; color: var(--white); background: var(--navy-deep); overflow: hidden; }
+  .st-hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+  .st-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6,13,46,.88) 0%, rgba(6,13,46,.55) 55%, rgba(6,13,46,.25) 100%); }
+  .st-hero__inner { position: relative; z-index: 1; width: min(1200px, 90vw); margin: 0 auto; padding: 160px 0 88px; }
+  .st-eyebrow { display: inline-block; font-family: var(--sans); font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
+  .st-hero h1 { font-family: var(--display); font-weight: 600; font-size: clamp(2.6rem, 5.4vw, 4.6rem); line-height: 1.04; max-width: 14ch; margin-bottom: 28px; }
+  .st-hero p { max-width: 620px; font-size: 1.06rem; line-height: 1.7; opacity: .9; margin-bottom: 16px; }
+  .st-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+  .st-btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 28px; font-family: var(--sans); font-weight: 600; font-size: 15px; text-decoration: none; border: 1px solid transparent; transition: background .3s, color .3s, border-color .3s; }
+  .st-btn--gold { background: var(--gold); color: var(--navy-deep); }
+  .st-btn--gold:hover { background: var(--white); }
+  .st-btn--line { border-color: rgba(255,255,255,.55); color: var(--white); }
+  .st-btn--line:hover { border-color: var(--gold); color: var(--gold); }
+
+  .st-section { width: min(1200px, 90vw); margin: 0 auto; padding: 110px 0; }
+  .st-section--navy { width: 100%; background: var(--navy); color: var(--white); padding: 110px 0; }
+  .st-section--navy .st-inner { width: min(1200px, 90vw); margin: 0 auto; }
+  .st-head { max-width: 720px; margin-bottom: 56px; }
+  .st-head h2 { font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.1; color: var(--navy); margin-bottom: 20px; }
+  .st-section--navy .st-head h2 { color: var(--white); }
+  .st-head p { font-size: 1.05rem; line-height: 1.75; color: #3c4664; margin-bottom: 14px; }
+  .st-section--navy .st-head p { color: rgba(255,255,255,.82); }
+
+  .st-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+  .st-intro p { font-size: 1.05rem; line-height: 1.8; color: #3c4664; margin-bottom: 18px; }
+  .st-steps { list-style: none; border-top: 1px solid rgba(11,27,86,.15); }
+  .st-steps li { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 22px 0; border-bottom: 1px solid rgba(11,27,86,.15); }
+  .st-steps span { font-family: var(--display); color: var(--gold); font-weight: 600; font-size: 1.1rem; }
+  .st-steps strong { display: block; color: var(--navy); font-weight: 600; margin-bottom: 4px; }
+  .st-steps p { color: #3c4664; line-height: 1.6; }
+
+  .st-dest { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .st-card { position: relative; min-height: 440px; display: flex; flex-direction: column; justify-content: flex-end; padding: 36px; color: var(--white); background: var(--navy-deep); overflow: hidden; }
+  .st-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+  .st-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,13,46,.1) 0%, rgba(6,13,46,.9) 100%); z-index: 1; }
+  .st-card > * { position: relative; z-index: 2; }
+  .st-card small { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+  .st-card h3 { font-family: var(--display); font-weight: 600; font-size: 1.8rem; margin-bottom: 12px; }
+  .st-card p { font-size: .98rem; line-height: 1.6; opacity: .9; }
+  .st-card--wide { grid-column: 1 / -1; min-height: 360px; }
+
+  .st-offer { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .st-offer__media { position: relative; aspect-ratio: 4 / 5; overflow: hidden; }
+  .st-offer__media img { width: 100%; height: 100%; object-fit: cover; }
+  .st-offer__copy h2 { font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 3.4vw, 2.8rem); color: var(--navy); line-height: 1.1; margin-bottom: 18px; }
+  .st-offer__copy p { color: #3c4664; font-size: 1.05rem; line-height: 1.75; margin-bottom: 16px; }
+  .st-offer__copy .st-btn { background: var(--navy); color: var(--white); margin-top: 12px; }
+  .st-offer__copy .st-btn:hover { background: var(--gold); color: var(--navy-deep); }
+
+  .st-faq { max-width: 860px; }
+  .st-faq details { border-bottom: 1px solid rgba(11,27,86,.15); padding: 22px 0; }
+  .st-faq summary { cursor: pointer; font-family: var(--display); font-weight: 600; font-size: 1.15rem; color: var(--navy); list-style: none; }
+  .st-faq p { margin-top: 12px; color: #3c4664; line-height: 1.7; }
+
+  .st-cta { text-align: left; }
+  .st-cta h2 { font-family: var(--display); font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1.08; margin-bottom: 20px; max-width: 18ch; }
+  .st-cta p { max-width: 560px; opacity: .85; line-height: 1.7; margin-bottom: 36px; }
+
+  @media (max-width: 900px) {
+    .st-intro, .st-offer { grid-template-columns: 1fr; gap: 40px; }
+    .st-dest { grid-template-columns: 1fr; }
+    .st-card { min-height: 380px; padding: 28px; }
+    .st-section, .st-section--navy .st-inner { padding-top: 80px; padding-bottom: 80px; }
+    .st-section { padding-left: 0; padding-right: 0; }
+  }
+  @media (max-width: 560px) {
+    .st-hero__inner { padding-top: 130px; padding-bottom: 64px; }
+    .st-btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body class="home-page">
+
+<header class="st-hero" id="top">
+  <img class="st-hero__img" src="images/Woman_holding_visa_in_graduation%E2%80%A6_2K_20260910083620.jpeg" alt="Graduate holding a visa, celebrating a study abroad milestone">
+  <nav class="nav" aria-label="Main Navigation"><a href="/" class="nav__logo"><img src="images/lightlogo.png" alt="Fly Connect Global"></a><button class="nav__toggle" id="navToggle" aria-label="Open Menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button><div class="nav__menu" id="navMenu"><a href="/" class="nav__link nav__link--plain">Home</a><a href="/about" class="nav__link nav__link--plain">About</a><a href="/services" class="nav__link nav__link--plain" aria-current="page">Services</a><a href="/partner" class="nav__link nav__link--plain">Partner</a><a href="/contact" class="nav__link nav__link--plain">Contact</a><a href="/findmyroute" class="nav__cta nav__cta--mobile">Find My Route</a></div><a href="/findmyroute" class="nav__cta">Find My Route</a></nav>
+  <div class="st-hero__inner">
+    <span class="st-eyebrow">Study Abroad with Fly Connect Global</span>
+    <h1>Your Global Education Journey Starts With the Right Decision.</h1>
+    <p>Your future deserves more than a random school application. It deserves a well-planned journey.</p>
+    <p>At Fly Connect Global, we help students explore international study opportunities, identify suitable programmes, understand admission requirements and prepare for the next stage of their educational journey.</p>
+    <p>From choosing the right destination to admission support, study visa readiness and travel planning, we provide guidance to help you move forward with clarity and confidence.</p>
+    <div class="st-actions">
+      <a class="st-btn st-btn--gold" href="/contact">Start Your Study Enquiry <span aria-hidden="true">↗</span></a>
+      <a class="st-btn st-btn--line" href="/contact">Speak With a Study Advisor</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="st-section" aria-labelledby="st-dest-title">
+    <div class="st-head">
+      <span class="st-eyebrow" style="color:var(--gold)">Study Destinations</span>
+      <h2 id="st-dest-title">Find a Study Destination That Fits Your Ambition.</h2>
+      <p>Studying abroad opens doors to new academic experiences, international exposure and opportunities for personal and professional growth.</p>
+      <p>But choosing where to study is an important decision. Your academic background, preferred course, financial capacity, career goals and future plans all matter.</p>
+      <p>We help you explore suitable study destinations and understand the options available to you.</p>
+    </div>
+    <div class="st-dest">
+      <article class="st-card st-card--wide">
+        <img src="images/Team.jpeg" alt="Fly Connect Global advisors with students">
+        <small>United Kingdom</small>
+        <h3>United Kingdom</h3>
+        <p>Discover undergraduate, postgraduate and research opportunities in a globally respected university system. <mark>[Remaining UK copy from the brief to be added: the brief is cut off at this point.]</mark></p>
+      </article>
+      <article class="st-card">
+        <img src="images/Holding_passport_with_Canada_lan%E2%80%A6_2K_20260910084130.jpeg" alt="Passport held with a Canada travel document">
+        <small>Canada</small>
+        <h3>Canada</h3>
+        <p>Canada is one of our strongest study destinations. <mark>[Canada offer details to be confirmed: 50% off the processing fee, deadline 13 November, year to confirm.]</mark></p>
+      </article>
+      <article class="st-card">
+        <img src="images/landmark.jpeg" alt="Landmark building in a university city">
+        <small>More destinations</small>
+        <h3>Finland, Qatar, Morocco</h3>
+        <p><mark>[Destination copy to be added from the brief.]</mark></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="st-section--navy" aria-labelledby="st-how-title">
+    <div class="st-inner">
+      <div class="st-intro">
+        <div>
+          <div class="st-head" style="margin-bottom:24px">
+            <span class="st-eyebrow" style="color:var(--gold)">How It Works</span>
+            <h2 id="st-how-title" style="color:var(--white)">A clear plan, step by step.</h2>
+          </div>
+          <p style="color:rgba(255,255,255,.82);font-size:1.05rem;line-height:1.8">We learn your academic background, budget and timeline, then shortlist programmes that match your goals. We prepare your documents and applications with you, and guide you through your visa and your move.</p>
+          <p style="color:rgba(255,255,255,.82);font-size:1.05rem;line-height:1.8"><mark>[Admission and visa support detail to be added from the brief.]</mark></p>
+        </div>
+        <ol class="st-steps" style="color:var(--white)">
+          <li><span>01</span><div><strong>Learn your goals</strong><p>Your background, budget and timeline.</p></div></li>
+          <li><span>02</span><div><strong>Shortlist programmes</strong><p>Courses and institutions that fit you.</p></div></li>
+          <li><span>03</span><div><strong>Prepare your applications</strong><p>Documents and admissions, done with you.</p></div></li>
+          <li><span>04</span><div><strong>Move forward</strong><p>Visa readiness and travel planning.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="st-section" aria-labelledby="st-offer-title">
+    <div class="st-offer">
+      <div class="st-offer__media">
+        <img src="images/Woman_holding_visa_in_graduation%E2%80%A6_2K_20260910083620.jpeg" alt="Graduate holding a visa">
+      </div>
+      <div class="st-offer__copy">
+        <span class="st-eyebrow" style="color:var(--navy)">Ready to begin</span>
+        <h2 id="st-offer-title">Tell us where you want to study.</h2>
+        <p>Book a free consultation and we will explain how to begin, which destinations suit your profile and what your next steps look like.</p>
+        <p><mark>[Consultation terms and any payment plan details to be confirmed.]</mark></p>
+        <a class="st-btn" href="/contact">Start Your Study Enquiry <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="st-section" aria-labelledby="st-faq-title">
+    <div class="st-head">
+      <span class="st-eyebrow" style="color:var(--gold)">Questions</span>
+      <h2 id="st-faq-title">Good questions to ask before you apply.</h2>
+    </div>
+    <div class="st-faq">
+      <details><summary>Can I visit your office?</summary><p>Yes, at our Lagos or Abeokuta offices. <mark>[Confirm office visit policy.]</mark></p></details>
+      <details><summary>What is your refund policy?</summary><p><mark>[Refund terms to be confirmed. See the Terms and Refund Policy.]</mark></p></details>
+      <details><summary>What happens if my visa is refused?</summary><p><mark>[Visa-refusal terms to be confirmed.]</mark></p></details>
+    </div>
+  </section>
+
+  <section class="st-section--navy st-cta" aria-labelledby="st-final-title">
+    <div class="st-inner">
+      <span class="st-eyebrow">Your next chapter</span>
+      <h2 id="st-final-title">Let's turn your plans into a clear pathway.</h2>
+      <p>Wherever you want to study, you deserve the right support to get there.</p>
+      <div class="st-actions" style="margin-top:0">
+        <a class="st-btn st-btn--gold" href="/contact">Start Your Study Enquiry <span aria-hidden="true">↗</span></a>
+        <a class="st-btn st-btn--line" href="/contact">Speak With a Study Advisor</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer"><div class="site-footer__main"><div class="site-footer__brand"><img src="images/darklogo.png" alt="Fly Connect Global" class="site-footer__logo"><p class="site-footer__location">Lagos, Nigeria</p></div><div class="site-footer__col"><h3 class="site-footer__heading">Services</h3><a href="/study" class="site-footer__link">Study Abroad</a><a href="/work-relocation" class="site-footer__link">Work &amp; Relocate</a><a href="/visit-tourism" class="site-footer__link">Visit &amp; Tourism</a><a href="/book-flight" class="site-footer__link">Book A Flight</a><a href="/business" class="site-footer__link">Business &amp; Investment</a><a href="/leadership-exchange" class="site-footer__link">Leadership &amp; Exchange</a></div><div class="site-footer__col"><h3 class="site-footer__heading">Company</h3><a href="/about" class="site-footer__link">About</a><a href="/partner" class="site-footer__link">Partner</a><a href="/contact" class="site-footer__link">Contact</a></div><div class="site-footer__col"><h3 class="site-footer__heading">Get Started</h3><a href="/findmyroute" class="site-footer__link">Find My Route</a></div></div><div class="site-footer__bottom"><p class="site-footer__copyright">All Rights Reserved. Fly Connect Global &copy; 2026</p><div class="site-footer__bottom-links"><a href="/privacy-policy" class="site-footer__bottom-link">Privacy Policy</a><a href="/terms" class="site-footer__bottom-link">Legal</a></div></div></footer>
+
+<script src="script.js"></script>
+<script src="/flyconnect-ai.js" defer></script>
+</body>
+</html>
