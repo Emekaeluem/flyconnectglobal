@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visit &amp; Tourism | Fly Connect Global</title>
+<meta name="description" content="Plan your visit with Fly Connect Global. Guidance for family visits, holidays, business travel, events and tours in Africa and Nigeria.">
+<link rel="canonical" href="https://www.flyconnectglobal.com/visit-tourism">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fly Connect Global">
+<meta property="og:title" content="Visit &amp; Tourism | Fly Connect Global">
+<meta property="og:description" content="See the world. Make every journey count. Travel planning with Fly Connect Global.">
+<meta property="og:url" content="https://www.flyconnectglobal.com/visit-tourism">
+<meta property="og:image" content="https://www.flyconnectglobal.com/images/tourist-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=general-sans@400,500,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/flyconnect-ai.css">
+<style>
+  :root { --ink: #0B1B56; --muted: #4A5573; --line: rgba(11,27,86,.14); --gold-ink: #8F6B00; --soft: #F3F5FA; }
+  .vt h1, .vt h2, .vt h3 { font-family: var(--display); font-weight: 600; letter-spacing: -.01em; }
+  .vt p { font-family: var(--sans); line-height: 1.7; }
+  .vt-wrap { width: min(1200px, 90vw); margin: 0 auto; }
+  .vt-eyebrow { display: inline-block; font-size: 12.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 18px; }
+  .vt-eyebrow--light { color: var(--gold); }
+  .vt-sec { padding: clamp(72px, 9vw, 120px) 0; }
+  .vt-sec--navy { background: var(--navy); color: var(--white); }
+  .vt-sec--soft { background: var(--soft); }
+  .vt-head { max-width: 760px; margin-bottom: 56px; }
+  .vt-head h2 { font-size: clamp(2.1rem, 3.8vw, 3.2rem); line-height: 1.08; margin-bottom: 18px; color: var(--ink); }
+  .vt-head--light h2 { color: var(--white); }
+  .vt-head p { color: var(--muted); font-size: 1.05rem; }
+  .vt-head--light p { color: rgba(255,255,255,.82); }
+
+  .vt-btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 28px; border-radius: 999px; font-family: var(--sans); font-weight: 600; font-size: 15px; text-decoration: none; border: 1px solid transparent; transition: background .35s ease, color .35s ease, border-color .35s ease, transform .35s ease, box-shadow .35s ease; }
+  .vt-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -16px rgba(0,0,0,.55); }
+  .vt-btn--gold { background: var(--gold); color: var(--navy-deep); }
+  .vt-btn--gold:hover { background: var(--white); }
+  .vt-btn--line { border-color: rgba(255,255,255,.6); color: var(--white); }
+  .vt-btn--line:hover { border-color: var(--gold); color: var(--gold); }
+  .vt-btn--navy { background: var(--navy); color: var(--white); }
+  .vt-btn--navy:hover { background: var(--gold); color: var(--navy-deep); }
+
+  /* hero */
+  .vt-hero { position: relative; min-height: 92vh; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white); overflow: hidden; background: var(--navy-deep); }
+  .vt-hero__media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% center; }
+  .vt-hero__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,13,46,.55) 0%, rgba(6,13,46,.35) 40%, rgba(6,13,46,.85) 100%); }
+  .vt-hero__content { position: relative; padding: 150px 0 260px; }
+  .vt-hero h1 { font-size: clamp(2.9rem, 6.6vw, 5.8rem); line-height: 1.02; max-width: 15ch; margin: 0 auto 26px; color: var(--white); }
+  .vt-hero h1 em { font-style: normal; color: var(--gold); }
+  .vt-hero__lead { font-size: 1.12rem; max-width: 620px; margin: 0 auto 40px; color: rgba(255,255,255,.9); }
+  .vt-hero__actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+  .vt-hero .vt-eyebrow { color: var(--gold); }
+
+  /* enquiry panel */
+  .vt-panel { position: relative; margin-top: -170px; z-index: 2; }
+  .vt-panel__box { background: var(--white); border-radius: 24px; box-shadow: 0 40px 80px -40px rgba(6,13,46,.6); padding: 36px; display: grid; grid-template-columns: 1.1fr 1fr 1fr 1fr; gap: 24px; align-items: stretch; }
+  .vt-panel__intro { display: flex; flex-direction: column; justify-content: center; }
+  .vt-panel__intro h2 { font-size: 1.6rem; color: var(--ink); line-height: 1.2; margin-bottom: 8px; }
+  .vt-panel__intro p { color: var(--muted); font-size: .95rem; }
+  .vt-panel__opt { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: 22px; border-radius: 16px; border: 1px solid var(--line); text-decoration: none; color: var(--ink); transition: border-color .4s ease, box-shadow .4s ease, transform .4s ease; }
+  .vt-panel__opt:hover { border-color: var(--gold); box-shadow: 0 18px 34px -22px rgba(11,27,86,.5); transform: translateY(-3px); }
+  .vt-panel__opt strong { font-family: var(--display); font-size: 1.1rem; font-weight: 600; }
+  .vt-panel__opt span { font-size: .9rem; color: var(--muted); }
+
+  /* intro */
+  .vt-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; align-items: center; }
+  .vt-intro h2 { font-size: clamp(2.1rem, 3.8vw, 3.2rem); line-height: 1.08; margin-bottom: 26px; color: var(--ink); }
+  .vt-intro p { color: var(--muted); font-size: 1.05rem; margin-bottom: 18px; }
+  .vt-collage { position: relative; min-height: 520px; }
+  .vt-collage img { position: absolute; border-radius: 22px; object-fit: cover; box-shadow: 0 30px 60px -30px rgba(11,27,86,.55); }
+  .vt-collage__a { left: 0; top: 0; width: 78%; aspect-ratio: 4 / 5; }
+  .vt-collage__b { right: 0; bottom: 0; width: 50%; aspect-ratio: 1 / 1; border: 8px solid var(--white); }
+
+  /* experiences */
+  .exp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .exp { display: flex; flex-direction: column; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 20px; padding: 36px 32px; transition: transform .5s ease, background .5s ease, border-color .5s ease; }
+  .exp:hover { transform: translateY(-5px); background: rgba(255,255,255,.1); border-color: var(--gold); }
+  .exp__num { font-family: var(--display); color: var(--gold); font-size: 1rem; margin-bottom: 24px; }
+  .exp h3 { font-size: 1.3rem; line-height: 1.25; color: var(--white); margin-bottom: 14px; }
+  .exp p { color: rgba(255,255,255,.82); font-size: .96rem; flex: 1; margin-bottom: 22px; }
+  .exp__link { color: var(--gold); text-decoration: none; font-weight: 600; font-size: .95rem; }
+  .exp__link:hover { text-decoration: underline; }
+
+  .vt-closing { text-align: center; }
+  .vt-closing h2 { font-size: clamp(2.4rem, 4.6vw, 3.8rem); line-height: 1.06; color: var(--ink); max-width: 18ch; margin: 0 auto 22px; }
+  .vt-closing p { color: var(--muted); font-size: 1.1rem; max-width: 560px; margin: 0 auto 40px; }
+  .vt-closing__actions { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+  .vt-disc { padding: 72px 0; background: var(--soft); }
+  .vt-disc p { font-size: .9rem; color: var(--muted); max-width: 900px; margin-bottom: 10px; }
+
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1); }
+  .reveal.is-in { opacity: 1; transform: none; }
+  .vt-rise { opacity: 0; transform: translateY(22px); animation: vt-rise 1s cubic-bezier(.2,.7,.2,1) forwards; }
+  .vt-rise--1 { animation-delay: .1s; } .vt-rise--2 { animation-delay: .25s; } .vt-rise--3 { animation-delay: .4s; }
+  @keyframes vt-rise { to { opacity: 1; transform: translateY(0); } }
+
+  @media (max-width: 1000px) {
+    .vt-intro { grid-template-columns: 1fr; gap: 56px; }
+    .vt-panel__box { grid-template-columns: 1fr 1fr; }
+    .vt-panel__intro { grid-column: 1 / -1; }
+    .exp-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 720px) {
+    .vt-hero__content { padding: 120px 0 230px; }
+    .vt-panel { margin-top: -150px; }
+    .vt-panel__box { grid-template-columns: 1fr; padding: 22px; }
+    .vt-collage { min-height: 400px; }
+    .exp-grid { grid-template-columns: 1fr; }
+    .vt-btn { width: 100%; justify-content: center; }
+    .vt-hero__actions, .vt-closing__actions { flex-direction: column; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal, .vt-rise { opacity: 1 !important; transform: none !important; }
+    .vt-hero__media { display: none; }
+  }
+</style>
+</head>
+<body class="home-page">
+
+<header class="vt-navwrap" style="background:var(--navy)">
+  <nav class="nav" aria-label="Main Navigation"><a href="/" class="nav__logo"><img src="images/lightlogo.png" alt="Fly Connect Global"></a><button class="nav__toggle" id="navToggle" aria-label="Open Menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button><div class="nav__menu" id="navMenu"><a href="/" class="nav__link nav__link--plain">Home</a><a href="/about" class="nav__link nav__link--plain">About</a><a href="/services" class="nav__link nav__link--plain">Services</a><a href="/partner" class="nav__link nav__link--plain">Partner</a><a href="/contact" class="nav__link nav__link--plain">Contact</a><a href="/findmyroute" class="nav__cta nav__cta--mobile">Find My Route</a></div><a href="/findmyroute" class="nav__cta">Find My Route</a></nav>
+</header>
+
+<main class="vt">
+
+  <section class="vt-hero" aria-labelledby="hero-title">
+    <video class="vt-hero__media" autoplay muted loop playsinline poster="images/tourist-poster.jpg" aria-hidden="true">
+      <source src="images/tourist.mp4" type="video/mp4">
+    </video>
+    <div class="vt-hero__shade" aria-hidden="true"></div>
+    <div class="vt-wrap vt-hero__content">
+      <span class="vt-eyebrow vt-rise vt-rise--1">Visit &amp; Tourism with Fly Connect Global</span>
+      <h1 id="hero-title" class="vt-rise vt-rise--2">See the World. <em>Make Every Journey Count.</em></h1>
+      <p class="vt-hero__lead vt-rise vt-rise--3">Whether you're visiting loved ones, exploring a new destination, attending an important event or planning a holiday, we help you prepare for your journey with clarity and confidence.</p>
+      <div class="vt-hero__actions vt-rise vt-rise--3">
+        <a class="vt-btn vt-btn--gold" href="/contact">Check My Travel Readiness <span aria-hidden="true">↗</span></a>
+        <a class="vt-btn vt-btn--line" href="/contact">Plan My Trip</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="vt-panel" aria-label="Travel planning options">
+    <div class="vt-wrap">
+      <div class="vt-panel__box reveal">
+        <div class="vt-panel__intro">
+          <h2>Where would you like to go?</h2>
+          <p>Choose a trip type and tell us about your plans.</p>
+        </div>
+        <a class="vt-panel__opt" href="/contact"><strong>Visiting family</strong><span>Plan a visit to loved ones abroad.</span></a>
+        <a class="vt-panel__opt" href="/contact"><strong>Holidays</strong><span>Plan leisure travel and itineraries.</span></a>
+        <a class="vt-panel__opt" href="/contact"><strong>Business visits</strong><span>Prepare for business travel.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="vt-sec" aria-labelledby="intro-title">
+    <div class="vt-wrap vt-intro">
+      <div class="reveal">
+        <span class="vt-eyebrow">Introduction</span>
+        <h2 id="intro-title">Every Great Journey Starts With a Good Plan.</h2>
+        <p>Whether you are visiting family, going on holiday or exploring Africa, we help you plan the trip with practical guidance: visa requirements, itineraries, accommodation and travel timing.</p>
+      </div>
+      <div class="vt-collage reveal" aria-hidden="true">
+        <img class="vt-collage__a" src="images/landmark.jpeg" alt="">
+        <img class="vt-collage__b" src="images/Holding_passport_with_Canada_lan%E2%80%A6_2K_20260910084130.jpeg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="vt-sec vt-sec--navy" aria-labelledby="exp-title">
+    <div class="vt-wrap">
+      <div class="vt-head vt-head--light reveal">
+        <span class="vt-eyebrow vt-eyebrow--light">Travel experiences</span>
+        <h2 id="exp-title">Travel for every reason</h2>
+        <p>From visits to loved ones to tours across Africa, we help you plan the trip that fits you.</p>
+      </div>
+      <div class="exp-grid">
+<article class="exp reveal"><span class="exp__num">01</span><h3>Family Visits</h3><p>Plan a visit to loved ones, with practical guidance on visa requirements, timing and travel arrangements.</p><a class="exp__link" href="/contact">Enquire about this <span aria-hidden="true">→</span></a></article>
+<article class="exp reveal"><span class="exp__num">02</span><h3>Holiday &amp; Leisure Travel</h3><p>Itinerary and travel planning for holidays, from the first idea through to the journey itself.</p><a class="exp__link" href="/contact">Enquire about this <span aria-hidden="true">→</span></a></article>
+<article class="exp reveal"><span class="exp__num">03</span><h3>Business Visits</h3><p>Support for business travel planning, including the documents and timing a visit may require.</p><a class="exp__link" href="/contact">Enquire about this <span aria-hidden="true">→</span></a></article>
+<article class="exp reveal"><span class="exp__num">04</span><h3>Events &amp; Special Occasions</h3><p>Planning for weddings, celebrations and other events abroad, with guidance on timing and travel.</p><a class="exp__link" href="/contact">Enquire about this <span aria-hidden="true">→</span></a></article>
+<article class="exp reveal"><span class="exp__num">05</span><h3>Group Tours</h3><p>Planning support for group travel, arranged around your group&#x27;s dates, size and goals.</p><a class="exp__link" href="/contact">Enquire about this <span aria-hidden="true">→</span></a></article>
+<article class="exp reveal"><span class="exp__num">06</span><h3>Africa &amp; Nigeria Inbound Tours</h3><p>Tour planning for visitors exploring Africa and Nigeria, shaped around your interests and schedule.</p><a class="exp__link" href="/contact">Enquire about this <span aria-hidden="true">→</span></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="vt-sec vt-closing" aria-labelledby="close-title">
+    <div class="vt-wrap">
+      <span class="vt-eyebrow reveal">Your next step</span>
+      <h2 id="close-title" class="reveal">Let's plan your next journey together.</h2>
+      <p class="reveal">Tell us where you want to go and what you have in mind. We will guide you on the appropriate next steps.</p>
+      <div class="vt-closing__actions reveal">
+        <a class="vt-btn vt-btn--navy" href="/contact">Plan My Trip <span aria-hidden="true">↗</span></a>
+        <a class="vt-btn vt-btn--line" href="/contact" style="color:var(--ink);border-color:var(--ink)">Contact Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="vt-disc" aria-label="Important disclaimer">
+    <div class="vt-wrap">
+      <p>Visa and entry requirements differ by country, nationality and purpose of travel. Decisions on visas, entry and travel are made by the relevant authorities.</p>
+      <p>Fly Connect Global provides travel planning and advisory services. We do not guarantee visa approval, entry or travel outcomes.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer"><div class="site-footer__main"><div class="site-footer__brand"><img src="images/darklogo.png" alt="Fly Connect Global" class="site-footer__logo"><p class="site-footer__location">Lagos, Nigeria</p></div><div class="site-footer__col"><h3 class="site-footer__heading">Services</h3><a href="/study" class="site-footer__link">Study Abroad</a><a href="/work-relocation" class="site-footer__link">Work &amp; Relocate</a><a href="/visit-tourism" class="site-footer__link">Visit &amp; Tourism</a><a href="/book-flight" class="site-footer__link">Book A Flight</a><a href="/business" class="site-footer__link">Business &amp; Investment</a><a href="/leadership-exchange" class="site-footer__link">Leadership &amp; Exchange</a></div><div class="site-footer__col"><h3 class="site-footer__heading">Company</h3><a href="/about" class="site-footer__link">About</a><a href="/partner" class="site-footer__link">Partner</a><a href="/contact" class="site-footer__link">Contact</a></div><div class="site-footer__col"><h3 class="site-footer__heading">Get Started</h3><a href="/findmyroute" class="site-footer__link">Find My Route</a></div></div><div class="site-footer__bottom"><p class="site-footer__copyright">All Rights Reserved. Fly Connect Global &copy; 2026</p><div class="site-footer__bottom-links"><a href="/privacy-policy" class="site-footer__bottom-link">Privacy Policy</a><a href="/terms" class="site-footer__bottom-link">Legal</a></div></div></footer>
+
+<script>
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      items.forEach(function (el) { el.classList.add('is-in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+<script src="script.js"></script>
+<script src="/flyconnect-ai.js" defer></script>
+</body>
+</html>
